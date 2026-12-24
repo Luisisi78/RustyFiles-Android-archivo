@@ -10,14 +10,14 @@ fn java_string<'local>(env: &mut JNIEnv<'local>, value: String) -> jstring {
     }
 }
 
-#[no_mangle]
+#[unsafe(no_mangle)]
 pub extern "system" fn Java_com_rustyfiles_android_RustBackend_nativeVersion(
     mut env: JNIEnv, _class: JClass,
 ) -> jstring {
     java_string(&mut env, format!("Rust engine · rf-core {} · rf-archive {}", env!("CARGO_PKG_VERSION"), env!("CARGO_PKG_VERSION")))
 }
 
-#[no_mangle]
+#[unsafe(no_mangle)]
 pub extern "system" fn Java_com_rustyfiles_android_RustBackend_nativeReadConfig(
     mut env: JNIEnv, _class: JClass, path: JString,
 ) -> jstring {
@@ -30,7 +30,7 @@ pub extern "system" fn Java_com_rustyfiles_android_RustBackend_nativeReadConfig(
     java_string(&mut env, payload.to_string())
 }
 
-#[no_mangle]
+#[unsafe(no_mangle)]
 pub extern "system" fn Java_com_rustyfiles_android_RustBackend_nativeListArchive(
     mut env: JNIEnv, _class: JClass, path: JString,
 ) -> jstring {
@@ -48,7 +48,7 @@ pub extern "system" fn Java_com_rustyfiles_android_RustBackend_nativeListArchive
     java_string(&mut env, payload.to_string())
 }
 
-#[no_mangle]
+#[unsafe(no_mangle)]
 pub extern "system" fn Java_com_rustyfiles_android_RustBackend_nativeExtractArchive(
     mut env: JNIEnv, _class: JClass, archive: JString, destination: JString,
 ) -> jstring {
@@ -63,7 +63,7 @@ pub extern "system" fn Java_com_rustyfiles_android_RustBackend_nativeExtractArch
     java_string(&mut env, payload.to_string())
 }
 
-#[no_mangle]
+#[unsafe(no_mangle)]
 pub extern "system" fn Java_com_rustyfiles_android_RustBackend_nativeCoreAvailable(
     _env: JNIEnv, _class: JClass,
 ) -> jboolean { 1 }
