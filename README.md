@@ -7,3 +7,5 @@ La arquitectura busca reutilizar Rust para la lógica compartida (~80%), Kotlin 
 Consulta [README-ANDROID.md](README-ANDROID.md) para el puente JNI, el motor de archivos comprimidos, los límites y la compilación APK.
 
 Inventario por archivo: `porting/source-file-inventory.csv`; plan: `porting/PORTING-PLAN.md`; mapa de UI: `porting/WINDOWS-UI-MAP.md`.
+
+La versión 1.1 añade solicitud del permiso especial Android `MANAGE_EXTERNAL_STORAGE`, acceso directo al almacenamiento compartido principal y conserva SAF para tarjetas SD y ubicaciones adicionales.

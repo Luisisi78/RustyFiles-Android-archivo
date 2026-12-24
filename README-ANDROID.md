@@ -62,3 +62,17 @@ Consulta `porting/source-file-inventory.csv` o `.json` para los 1,144 archivos R
 
 - `porting/PORTING-PLAN.md`: inventario por crate y orden de migración.
 - `porting/WINDOWS-UI-MAP.md`: mapa de los componentes visuales originales que deben reproducirse.
+
+
+## Acceso a todos los archivos del dispositivo
+
+La app declara `MANAGE_EXTERNAL_STORAGE` y ofrece una acción para abrir el panel especial de Android. El usuario debe activar manualmente **Permitir administrar todos los archivos**. Al volver, RustyFiles monta el almacenamiento compartido principal (`/storage/emulated/0`) y opera mediante `File`/`DocumentFile.fromFile`, en lugar de exigir que se elija una sola carpeta SAF.
+
+- En Android 11 (API 30) o posterior, el permiso se concede desde Ajustes > Acceso a todos los archivos.
+- En Android 10 y anteriores se conserva el selector SAF como alternativa; los permisos heredados no equivalen al permiso especial moderno.
+- Se mantiene el selector SAF para tarjetas SD, unidades y carpetas adicionales.
+- Android mantiene restricciones sobre ciertos directorios protegidos, especialmente `Android/data` y `Android/obb`; el permiso no elimina todas las restricciones del sistema.
+- `MANAGE_EXTERNAL_STORAGE` está sujeto a políticas de Google Play. Para distribución fuera de Play se puede conceder desde Ajustes; para publicar en Play se debe justificar que el núcleo de la app necesita administración general de archivos.
+- Este permiso es amplio y sensible. RustyFiles no lo concede silenciosamente: el usuario debe habilitarlo en el sistema.
+
+Las operaciones sobre rutas `file://` usan streams de archivos, mientras que ubicaciones SAF siguen usando `ContentResolver`. El almacenamiento externo extraíble puede requerir selección explícita mediante SAF.

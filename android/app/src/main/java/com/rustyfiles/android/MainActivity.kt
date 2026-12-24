@@ -3,6 +3,12 @@ package com.rustyfiles.android
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.os.Environment
+import android.os.Build
+import android.provider.Settings
+import java.io.File
+import java.io.FileInputStream
+import java.io.FileOutputStream
 import android.provider.DocumentsContract
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -58,8 +64,12 @@ private fun RustyFilesTheme(content: @Composable () -> Unit) {
 private fun RustyFilesScreen() {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    var root by remember { mutableStateOf<Uri?>(null) }
-    var tabs by remember { mutableStateOf(listOf<TabState>()) }
+    var root by remember {
+        mutableStateOf(if (hasAllFilesAccess()) Uri.fromFile(Environment.getExternalStorageDirectory()) else null)
+    }
+    var tabs by remember {
+        mutableStateOf(root?.let { listOf(TabState(1, it, "Almacenamiento interno")) } ?: emptyList())
+    }
     var activeTab by remember { mutableIntStateOf(0) }
     var files by remember { mutableStateOf<List<DocumentFile>>(emptyList()) }
     var query by remember { mutableStateOf("") }
@@ -88,10 +98,41 @@ private fun RustyFilesScreen() {
         else tabs = tabs.toMutableList().also { it[activeTab] = TabState(it[activeTab].id, uri, title ?: resolve(context, root, uri)?.name ?: "Carpeta") }
         refresh()
     }
+    LaunchedEffect(root, currentUri) { refresh() }
+
     val folderPicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
         if (uri != null) {
             runCatching { context.contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION) }
             root = uri; tabs = listOf(TabState(1, uri, "Almacenamiento")); activeTab = 0; refresh()
+        }
+    }
+
+    val allFilesAccessLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+        if (hasAllFilesAccess()) {
+            val storage = Uri.fromFile(Environment.getExternalStorageDirectory())
+            root = storage
+            tabs = listOf(TabState(1, storage, "Almacenamiento interno"))
+            activeTab = 0
+            refresh()
+            showMessage("Acceso al almacenamiento concedido")
+        } else {
+            showMessage("No se concedió el acceso a todos los archivos")
+        }
+    }
+
+    fun requestAllFilesAccess() {
+        if (hasAllFilesAccess()) {
+            val storage = Uri.fromFile(Environment.getExternalStorageDirectory())
+            root = storage
+            tabs = listOf(TabState(1, storage, "Almacenamiento interno"))
+            activeTab = 0
+            refresh()
+        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            val intent = Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION,
+                Uri.parse("package:${context.packageName}"))
+            allFilesAccessLauncher.launch(intent)
+        } else {
+            folderPicker.launch(null)
         }
     }
 
@@ -140,7 +181,13 @@ private fun RustyFilesScreen() {
                         }, enabled = root != null && currentUri != root) { Icon(Icons.Default.ArrowBack, "Atrás") }
                     },
                     actions = {
-                        IconButton(onClick = { folderPicker.launch(null) }) { Icon(Icons.Default.FolderOpen, "Elegir almacenamiento") }
+                        IconButton(onClick = { requestAllFilesAccess() }) {
+                            Icon(if (hasAllFilesAccess()) Icons.Default.FolderSpecial else Icons.Default.FolderOpen,
+                                if (hasAllFilesAccess()) "Acceso completo activado" else "Conceder acceso a todos los archivos")
+                        }
+                        IconButton(onClick = { folderPicker.launch(null) }) {
+                            Icon(Icons.Default.FolderOpen, "Elegir tarjeta SD u otra carpeta")
+                        }
                         IconButton(onClick = { searching = !searching; query = "" }) { Icon(Icons.Default.Search, "Buscar") }
                         IconButton(onClick = { layout = if (layout == LayoutMode.LIST) LayoutMode.GRID else LayoutMode.LIST }) { Icon(if (layout == LayoutMode.LIST) Icons.Default.GridView else Icons.Default.ViewList, "Cambiar vista") }
                         IconButton(onClick = { showMessage(RustBackend.status()) }) { Icon(Icons.Default.Memory, "Estado del motor Rust") }
@@ -168,8 +215,12 @@ private fun RustyFilesScreen() {
                     Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {
                         Icon(Icons.Default.FolderSpecial, null, Modifier.size(72.dp), tint = MaterialTheme.colorScheme.primary)
                         Text("Tus archivos, a tu manera", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
-                        Text("Conecta una carpeta o unidad para empezar. El acceso se concede mediante el selector seguro de Android.", style = MaterialTheme.typography.bodyMedium)
-                        Button(onClick = { folderPicker.launch(null) }) { Icon(Icons.Default.FolderOpen, null); Spacer(Modifier.width(8.dp)); Text("Seleccionar carpeta") }
+                        Text("Concede acceso al almacenamiento compartido para explorar tus archivos y carpetas desde RustyFiles.", style = MaterialTheme.typography.bodyMedium)
+                        Button(onClick = { requestAllFilesAccess() }) {
+                            Icon(Icons.Default.FolderSpecial, null); Spacer(Modifier.width(8.dp)); Text("Conceder acceso a todos los archivos")
+                        }
+                        TextButton(onClick = { folderPicker.launch(null) }) { Text("O seleccionar solamente una carpeta") }
+                        Text("Android abrirá un ajuste especial del sistema. Activa «Permitir administrar todos los archivos» y vuelve a RustyFiles.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
             } else {
@@ -304,7 +355,6 @@ private fun RustyFilesScreen() {
     }
 }
 
-@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
 private fun FileRow(file: DocumentFile, selected: Boolean, onClick: () -> Unit, onLongClick: () -> Unit, onMenu: () -> Unit) {
     Row(Modifier.fillMaxWidth().combinedClickable(onClick = onClick, onLongClick = onLongClick).background(if (selected) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surface).padding(start = 14.dp, end = 4.dp, top = 9.dp, bottom = 9.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -334,7 +384,7 @@ private fun zipDocuments(context: android.content.Context, sources: List<Documen
     val zipName = (sources.firstOrNull()?.name ?: "archivos").substringBeforeLast('.') + if (sources.size > 1) "-seleccion.zip" else ".zip"
     val output = destination.createFile("application/zip", zipName) ?: error("No se pudo crear el ZIP")
     try {
-        context.contentResolver.openOutputStream(output.uri)?.use { raw ->
+        openDocumentOutput(context, output).use { raw ->
             ZipOutputStream(BufferedOutputStream(raw)).use { zip ->
                 fun add(doc: DocumentFile, path: String) {
                     val name = path + (doc.name ?: "archivo")
@@ -343,17 +393,17 @@ private fun zipDocuments(context: android.content.Context, sources: List<Documen
                         doc.listFiles().forEach { add(it, "$name/") }
                     } else {
                         zip.putNextEntry(ZipEntry(name))
-                        context.contentResolver.openInputStream(doc.uri)?.use { it.copyTo(zip) }
+                        openDocumentInput(context, doc).use { it.copyTo(zip) }
                         zip.closeEntry()
                     }
                 }
                 sources.forEach { add(it, "") }
             }
-        } ?: error("No se pudo abrir el destino")
+        }
     } catch (e: Exception) { output.delete(); throw e }
 }
 private fun extractZip(context: android.content.Context, archive: DocumentFile, destination: DocumentFile) {
-    context.contentResolver.openInputStream(archive.uri)?.use { raw ->
+    openDocumentInput(context, archive).use { raw ->
         ZipInputStream(BufferedInputStream(raw)).use { zip ->
             while (true) {
                 val entry = zip.nextEntry ?: break
@@ -364,7 +414,7 @@ private fun extractZip(context: android.content.Context, archive: DocumentFile, 
                 if (entry.isDirectory) parent.findFile(safe.last()) ?: parent.createDirectory(safe.last())
                 else {
                     val out = parent.createFile("application/octet-stream", safe.last()) ?: error("No se pudo crear ${safe.last()}")
-                    context.contentResolver.openOutputStream(out.uri)?.use { zip.copyTo(it) } ?: error("No se pudo escribir ${safe.last()}")
+                    openDocumentOutput(context, out).use { zip.copyTo(it) }
                 }
                 zip.closeEntry()
             }
@@ -378,7 +428,7 @@ private fun isArchiveName(name: String?): Boolean {
 private fun copyToCache(context: android.content.Context, doc: DocumentFile, name: String): java.io.File {
     val safe = name.replace(Regex("[^A-Za-z0-9._-]"), "_")
     val out = java.io.File(context.cacheDir, "rf-in-${System.currentTimeMillis()}-$safe")
-    context.contentResolver.openInputStream(doc.uri)?.use { input -> out.outputStream().use { output -> input.copyTo(output) } }
+    openDocumentInput(context, doc).use { input -> out.outputStream().use { output -> input.copyTo(output) } }
         ?: error("No se pudo leer el archivo")
     return out
 }
@@ -391,8 +441,7 @@ private fun copyNativeOutput(context: android.content.Context, source: java.io.F
         } else {
             val out = destination.createFile("application/octet-stream", file.name) ?: error("No se pudo crear ${file.name}")
             file.inputStream().use { input ->
-                context.contentResolver.openOutputStream(out.uri)?.use { output -> input.copyTo(output) }
-                    ?: error("No se pudo escribir ${file.name}")
+                openDocumentOutput(context, out).use { output -> input.copyTo(output) }
             }
             count++
         }
@@ -401,13 +450,31 @@ private fun copyNativeOutput(context: android.content.Context, source: java.io.F
 }
 private fun formatBytes(n: Long): String = when { n < 1024 -> "$n B"; n < 1024*1024 -> "${n/1024} KB"; n < 1024L*1024*1024 -> "${n/(1024*1024)} MB"; else -> "%.2f GB".format(n.toDouble()/(1024*1024*1024)) }
 
+private fun hasAllFilesAccess(): Boolean =
+    Build.VERSION.SDK_INT < Build.VERSION_CODES.R || Environment.isExternalStorageManager()
+
 private fun parentDocumentUri(root: Uri, current: Uri): Uri? = runCatching {
-    val id = DocumentsContract.getDocumentId(current)
-    val parentId = id.substringBeforeLast('/', "")
-    if (parentId.isBlank()) null else DocumentsContract.buildDocumentUriUsingTree(root, parentId)
+    if (root.scheme == "file" && current.scheme == "file") {
+        val rootPath = File(root.path ?: return null).canonicalFile
+        val parent = File(current.path ?: return null).canonicalFile.parentFile ?: return null
+        if (parent.path != rootPath.path && !parent.path.startsWith(rootPath.path + File.separator)) null
+        else Uri.fromFile(parent)
+    } else {
+        val id = DocumentsContract.getDocumentId(current)
+        val parentId = id.substringBeforeLast('/', "")
+        if (parentId.isBlank()) null else DocumentsContract.buildDocumentUriUsingTree(root, parentId)
+    }
 }.getOrNull()
+
 private fun resolve(context: android.content.Context, root: Uri?, target: Uri?): DocumentFile? {
     if (root == null || target == null) return null
+    if (root.scheme == "file" && target.scheme == "file") {
+        if (!hasAllFilesAccess()) return null
+        val rootFile = File(root.path ?: return null).canonicalFile
+        val targetFile = File(target.path ?: return null).canonicalFile
+        if (targetFile.path != rootFile.path && !targetFile.path.startsWith(rootFile.path + File.separator)) return null
+        return DocumentFile.fromFile(targetFile)
+    }
     val tree = DocumentFile.fromTreeUri(context, root) ?: return null
     return findDoc(tree, target)
 }
@@ -416,6 +483,14 @@ private fun findDoc(node: DocumentFile, uri: Uri): DocumentFile? {
     if (!node.isDirectory) return null
     for (child in node.listFiles()) findDoc(child, uri)?.let { return it }
     return null
+}
+private fun openDocumentInput(context: android.content.Context, document: DocumentFile): java.io.InputStream {
+    return if (document.uri.scheme == "file") FileInputStream(File(document.uri.path!!))
+    else context.contentResolver.openInputStream(document.uri) ?: error("No se pudo leer ${document.name}")
+}
+private fun openDocumentOutput(context: android.content.Context, document: DocumentFile): java.io.OutputStream {
+    return if (document.uri.scheme == "file") FileOutputStream(File(document.uri.path!!))
+    else context.contentResolver.openOutputStream(document.uri, "w") ?: error("No se pudo escribir ${document.name}")
 }
 private fun pasteItems(context: android.content.Context, sources: List<DocumentFile>, root: Uri, destUri: Uri, cut: Boolean): String {
     val dest = resolve(context, root, destUri) ?: return "Destino no disponible"
@@ -435,8 +510,8 @@ private fun copyDocument(context: android.content.Context, source: DocumentFile,
     }
     val out = destination.createFile(source.type ?: "application/octet-stream", name) ?: return false
     return runCatching {
-        context.contentResolver.openInputStream(source.uri).use { input ->
-            context.contentResolver.openOutputStream(out.uri, "w").use { output -> input!!.copyTo(output!!) }
+        openDocumentInput(context, source).use { input ->
+            openDocumentOutput(context, out).use { output -> input.copyTo(output) }
         }; true
     }.getOrElse { out.delete(); false }
 }
