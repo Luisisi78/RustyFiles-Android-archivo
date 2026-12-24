@@ -1,0 +1,38 @@
+# Third-Party Notices
+
+## RustyFiles (upstream)
+
+Este proyecto es un port a Android de **RustyFiles**, creado por
+**Özer Güzel (gelenmedya)**:
+
+- Repositorio original: https://github.com/gelenmedya/rustyfiles
+- Licencia: MIT
+
+El código original se conserva en `upstream/` y este port reutiliza
+directamente sus crates Rust `rf-core` y `rf-archive` a través del puente
+JNI `rf-android-bridge`. Todo el crédito del diseño y del motor original
+es de su creador.
+
+```
+MIT License
+
+Copyright (c) 2026 Özer Güzel (gelenmedya)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

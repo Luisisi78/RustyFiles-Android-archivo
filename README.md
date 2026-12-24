@@ -9,3 +9,12 @@ Consulta [README-ANDROID.md](README-ANDROID.md) para el puente JNI, el motor de 
 Inventario por archivo: `porting/source-file-inventory.csv`; plan: `porting/PORTING-PLAN.md`; mapa de UI: `porting/WINDOWS-UI-MAP.md`.
 
 La versión 1.1 añade solicitud del permiso especial Android `MANAGE_EXTERNAL_STORAGE`, acceso directo al almacenamiento compartido principal y conserva SAF para tarjetas SD y ubicaciones adicionales.
+
+## Créditos y licencia
+
+**RustyFiles** original creado por **Özer Güzel (gelenmedya)**:
+https://github.com/gelenmedya/rustyfiles — licencia MIT.
+
+Este repositorio es un port a Android que conserva el código upstream en
+`upstream/` y reutiliza sus crates Rust `rf-core` y `rf-archive`. Ver
+[LICENSE](LICENSE) y [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

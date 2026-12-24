@@ -76,3 +76,12 @@ La app declara `MANAGE_EXTERNAL_STORAGE` y ofrece una acción para abrir el pane
 - Este permiso es amplio y sensible. RustyFiles no lo concede silenciosamente: el usuario debe habilitarlo en el sistema.
 
 Las operaciones sobre rutas `file://` usan streams de archivos, mientras que ubicaciones SAF siguen usando `ContentResolver`. El almacenamiento externo extraíble puede requerir selección explícita mediante SAF.
+
+## Créditos y licencia
+
+**RustyFiles** original creado por **Özer Güzel (gelenmedya)**:
+https://github.com/gelenmedya/rustyfiles — licencia MIT.
+
+Este repositorio es un port a Android que conserva el código upstream en
+`upstream/` y reutiliza sus crates Rust `rf-core` y `rf-archive`. Ver
+[LICENSE](LICENSE) y [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
