@@ -31,3 +31,17 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     debugImplementation("androidx.compose.ui:ui-tooling")
 }
+
+// Build the shared Rust engine for Android ABIs and package the resulting .so files.
+val buildRustAndroid by tasks.registering(Exec::class) {
+    workingDir = rootProject.projectDir.parentFile.resolve("upstream")
+    commandLine(
+        "cargo", "ndk",
+        "-t", "arm64-v8a",
+        "-t", "armeabi-v7a",
+        "-t", "x86_64",
+        "-o", projectDir.resolve("src/main/jniLibs").absolutePath,
+        "build", "--release", "-p", "rf-android-bridge"
+    )
+}
+tasks.named("preBuild").configure { dependsOn(buildRustAndroid) }

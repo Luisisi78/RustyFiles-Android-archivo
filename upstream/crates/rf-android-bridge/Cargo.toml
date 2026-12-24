@@ -1,0 +1,18 @@
+[package]
+name = "rf-android-bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+name = "rustyfiles_android"
+crate-type = ["cdylib"]
+
+[dependencies]
+jni = "0.21"
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+rf-core = { path = "../rf-core" }
+rf-archive = { path = "../rf-archive" }

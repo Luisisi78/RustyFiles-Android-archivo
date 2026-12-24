@@ -1,7 +1,7 @@
-# RustyFiles — Android port workspace
+# RustyFiles Android — Rust-first port
 
-The Android application is in `android/`. The complete original RustyFiles source (`upstream/` in the supplied zip, ~7,800 files / 87 MB including binaries) is not vendored in this repository because it exceeds the upload route's limits and is not needed to build the APK; see [UPSTREAM.md](UPSTREAM.md). and is built as a native APK with Jetpack Compose.
+El proyecto conserva el código upstream en `upstream/` y añade un port Android en `android/`.
 
-See [README-ANDROID.md](README-ANDROID.md) for Android build instructions, implemented functionality and porting status.
+La arquitectura busca reutilizar Rust para la lógica compartida (~80%), Kotlin para UI/Android (~15%) y configuración imprescindible (~5%). Estos porcentajes son objetivos, no una medición del estado actual.
 
-**Important:** Android's app is a substantial native port of file-management workflows, not yet a binary-compatible build of the Windows GPUI application. Desktop-only components are preserved upstream but require platform-specific adaptation before they can run on Android.
+Consulta [README-ANDROID.md](README-ANDROID.md) para el puente JNI, el motor de archivos comprimidos, los límites y la compilación APK.

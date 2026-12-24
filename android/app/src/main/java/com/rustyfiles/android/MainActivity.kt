@@ -77,21 +77,21 @@ private fun RustyFilesScreen() {
     var status by remember { mutableStateOf<String?>(null) }
 
     val currentUri = tabs.getOrNull(activeTab)?.uri
-    fun refresh(uriOverride: Uri? = null, rootOverride: Uri? = null) {
-        val r = rootOverride ?: root
-        val u = uriOverride ?: currentUri
+    fun refresh() {
+        val r = root
+        val u = currentUri
         files = if (r != null && u != null) resolve(context, r, u)?.listFiles()?.toList() ?: emptyList() else emptyList()
         selected = emptySet()
     }
     fun go(uri: Uri, title: String? = null) {
         if (tabs.isEmpty()) tabs = listOf(TabState(1, uri, title ?: "Inicio"))
         else tabs = tabs.toMutableList().also { it[activeTab] = TabState(it[activeTab].id, uri, title ?: resolve(context, root, uri)?.name ?: "Carpeta") }
-        refresh(uri)
+        refresh()
     }
     val folderPicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
         if (uri != null) {
             runCatching { context.contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION) }
-            root = uri; tabs = listOf(TabState(1, uri, "Almacenamiento")); activeTab = 0; refresh(uri, uri)
+            root = uri; tabs = listOf(TabState(1, uri, "Almacenamiento")); activeTab = 0; refresh()
         }
     }
 
@@ -123,7 +123,7 @@ private fun RustyFilesScreen() {
     }
     fun createTab(uri: Uri, name: String) {
         val nextId = (tabs.maxOfOrNull { it.id } ?: 0) + 1
-        tabs = tabs + TabState(nextId, uri, name); activeTab = tabs.lastIndex; refresh(uri)
+        tabs = tabs + TabState(nextId, uri, name); activeTab = tabs.lastIndex; refresh()
     }
 
     Scaffold(
@@ -143,6 +143,7 @@ private fun RustyFilesScreen() {
                         IconButton(onClick = { folderPicker.launch(null) }) { Icon(Icons.Default.FolderOpen, "Elegir almacenamiento") }
                         IconButton(onClick = { searching = !searching; query = "" }) { Icon(Icons.Default.Search, "Buscar") }
                         IconButton(onClick = { layout = if (layout == LayoutMode.LIST) LayoutMode.GRID else LayoutMode.LIST }) { Icon(if (layout == LayoutMode.LIST) Icons.Default.GridView else Icons.Default.ViewList, "Cambiar vista") }
+                        IconButton(onClick = { showMessage(RustBackend.status()) }) { Icon(Icons.Default.Memory, "Estado del motor Rust") }
                         IconButton(onClick = { sort = SortMode.entries[(sort.ordinal + 1) % SortMode.entries.size] }) { Icon(Icons.Default.Sort, "Ordenar") }
                     }
                 )
@@ -150,7 +151,7 @@ private fun RustyFilesScreen() {
                 if (tabs.isNotEmpty()) {
                     ScrollableTabRow(selectedTabIndex = activeTab, edgePadding = 8.dp) {
                         tabs.forEachIndexed { index, tab ->
-                            Tab(selected = index == activeTab, onClick = { activeTab = index; refresh(tab.uri) }, text = { Text(tab.title, maxLines = 1) }, icon = { Icon(Icons.Default.Folder, null) })
+                            Tab(selected = index == activeTab, onClick = { activeTab = index; refresh() }, text = { Text(tab.title, maxLines = 1) }, icon = { Icon(Icons.Default.Folder, null) })
                         }
                         TextButton(onClick = { currentUri?.let { createTab(it, "Nueva pestaña") } }) { Icon(Icons.Default.Add, null) }
                     }
@@ -240,6 +241,41 @@ private fun RustyFilesScreen() {
                     dialog = ""
                     if (dest != null) runOperation("zip") { zipDocuments(context, listOf(f), resolve(context, root, dest)!!); "Archivo ZIP creado" }
                 }) { Icon(Icons.Default.FolderZip, null); Text(" Comprimir en ZIP") }
+                if (!f.isDirectory && isArchiveName(f.name)) TextButton(onClick = {
+                    val archiveName = f.name ?: "archive"
+                    val destUri = currentUri
+                    dialog = ""
+                    if (destUri != null) runOperation("Rust archive list") {
+                        val cached = copyToCache(context, f, archiveName)
+                        try {
+                            val result = org.json.JSONObject(RustBackend.listArchive(cached.absolutePath))
+                            if (!result.optBoolean("ok")) "Rust: ${result.optString("error")}"
+                            else {
+                                val entries = result.optJSONArray("entries")
+                                val preview = (0 until minOf(entries?.length() ?: 0, 4)).mapNotNull { i -> entries?.optJSONObject(i)?.optString("path") }
+                                "Motor Rust: ${entries?.length() ?: 0} entradas · ${preview.joinToString(", ")}"
+                            }
+                        } finally { cached.delete() }
+                    }
+                }) { Icon(Icons.Default.Code, null); Text(" Contenido con motor Rust") }
+                if (!f.isDirectory && isArchiveName(f.name)) TextButton(onClick = {
+                    val archiveName = f.name ?: "archive"
+                    val destUri = currentUri
+                    dialog = ""
+                    if (destUri != null) runOperation("Rust archive extract") {
+                        val cached = copyToCache(context, f, archiveName)
+                        val output = java.io.File(context.cacheDir, "rf-extract-${System.currentTimeMillis()}").apply { mkdirs() }
+                        try {
+                            val result = org.json.JSONObject(RustBackend.extractArchive(cached.absolutePath, output.absolutePath))
+                            if (!result.optBoolean("ok")) "Rust: ${result.optString("error")}"
+                            else {
+                                val targetFolder = resolve(context, root, destUri) ?: error("Destino no disponible")
+                                val extracted = copyNativeOutput(context, output, targetFolder)
+                                "${result.optLong("files")} archivos extraídos con Rust ($extracted copiados)"
+                            }
+                        } finally { cached.delete(); output.deleteRecursively() }
+                    }
+                }) { Icon(Icons.Default.Unarchive, null); Text(" Extraer con motor Rust") }
                 if (!f.isDirectory && f.name?.endsWith(".zip", true) == true) TextButton(onClick = {
                     val dest = currentUri
                     dialog = ""
@@ -334,6 +370,34 @@ private fun extractZip(context: android.content.Context, archive: DocumentFile, 
             }
         }
     } ?: error("No se pudo leer el ZIP")
+}
+private fun isArchiveName(name: String?): Boolean {
+    val n = name?.lowercase() ?: return false
+    return listOf(".zip", ".7z", ".rar", ".tar", ".tar.gz", ".tgz", ".tar.zst", ".tzst", ".gz", ".xz", ".zst", ".bz2", ".iso").any { n.endsWith(it) }
+}
+private fun copyToCache(context: android.content.Context, doc: DocumentFile, name: String): java.io.File {
+    val safe = name.replace(Regex("[^A-Za-z0-9._-]"), "_")
+    val out = java.io.File(context.cacheDir, "rf-in-${System.currentTimeMillis()}-$safe")
+    context.contentResolver.openInputStream(doc.uri)?.use { input -> out.outputStream().use { output -> input.copyTo(output) } }
+        ?: error("No se pudo leer el archivo")
+    return out
+}
+private fun copyNativeOutput(context: android.content.Context, source: java.io.File, destination: DocumentFile): Int {
+    var count = 0
+    source.listFiles()?.forEach { file ->
+        if (file.isDirectory) {
+            val dir = destination.createDirectory(file.name) ?: error("No se pudo crear ${file.name}")
+            count += copyNativeOutput(context, file, dir)
+        } else {
+            val out = destination.createFile("application/octet-stream", file.name) ?: error("No se pudo crear ${file.name}")
+            file.inputStream().use { input ->
+                context.contentResolver.openOutputStream(out.uri)?.use { output -> input.copyTo(output) }
+                    ?: error("No se pudo escribir ${file.name}")
+            }
+            count++
+        }
+    }
+    return count
 }
 private fun formatBytes(n: Long): String = when { n < 1024 -> "$n B"; n < 1024*1024 -> "${n/1024} KB"; n < 1024L*1024*1024 -> "${n/(1024*1024)} MB"; else -> "%.2f GB".format(n.toDouble()/(1024*1024*1024)) }
 
