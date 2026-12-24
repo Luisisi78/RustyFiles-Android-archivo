@@ -99,6 +99,7 @@ private fun RustyFilesScreen() {
         refresh()
     }
     LaunchedEffect(root, currentUri) { refresh() }
+    fun showMessage(s: String) { status = s }
 
     val folderPicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
         if (uri != null) {
@@ -147,7 +148,6 @@ private fun RustyFilesScreen() {
         if (ascending) sorted else sorted.reversed()
     }
 
-    fun showMessage(s: String) { status = s }
     fun runOperation(label: String, operation: suspend () -> String) {
         scope.launch {
             busy = true
