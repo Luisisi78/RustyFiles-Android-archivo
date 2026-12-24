@@ -1,0 +1,1145 @@
+path,crate,classification,gpui,windows_api,linux_or_unix,apple_api,android_api,bytes
+upstream/crates/rf-android-bridge/src/lib.rs,rf-android-bridge,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,True,3280
+upstream/crates/rf-app/assets/emoji/files.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2241
+upstream/crates/rf-app/build.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6661
+upstream/crates/rf-app/examples/bench_cli.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1801
+upstream/crates/rf-app/examples/thumb_probe/main.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,35383
+upstream/crates/rf-app/src/actions.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,34081
+upstream/crates/rf-app/src/addon_look.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,6663
+upstream/crates/rf-app/src/addons.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,75446
+upstream/crates/rf-app/src/addons_page.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,116258
+upstream/crates/rf-app/src/address_cmd.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,True,False,False,32824
+upstream/crates/rf-app/src/admin_helper.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,15765
+upstream/crates/rf-app/src/aliases.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,5120
+upstream/crates/rf-app/src/app_icon.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,2616
+upstream/crates/rf-app/src/archive_dialog.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,35288
+upstream/crates/rf-app/src/archive_view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,72590
+upstream/crates/rf-app/src/background.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,13336
+upstream/crates/rf-app/src/bench.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,55303
+upstream/crates/rf-app/src/bench_view.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,64785
+upstream/crates/rf-app/src/bookmarks.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,18928
+upstream/crates/rf-app/src/bookmarks_bar.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,36495
+upstream/crates/rf-app/src/brand.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,4701
+upstream/crates/rf-app/src/bulk_rename.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,29723
+upstream/crates/rf-app/src/calc.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5110
+upstream/crates/rf-app/src/clip_panel.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,17987
+upstream/crates/rf-app/src/cloud_preview.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10976
+upstream/crates/rf-app/src/command_palette.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,29983
+upstream/crates/rf-app/src/conflict_dialog.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,21722
+upstream/crates/rf-app/src/convert_audio.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16176
+upstream/crates/rf-app/src/convert_cli.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,26257
+upstream/crates/rf-app/src/convert_defaults.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,3103
+upstream/crates/rf-app/src/convert_documents.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,14424
+upstream/crates/rf-app/src/convert_ring.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,24454
+upstream/crates/rf-app/src/convert_table.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5227
+upstream/crates/rf-app/src/convert_video.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,14694
+upstream/crates/rf-app/src/convert_video_helper.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5148
+upstream/crates/rf-app/src/ctx_menu.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,189930
+upstream/crates/rf-app/src/cursor_blur.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9722
+upstream/crates/rf-app/src/cut_marks.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6140
+upstream/crates/rf-app/src/desktop_page.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,24186
+upstream/crates/rf-app/src/disk_dupes.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,32683
+upstream/crates/rf-app/src/disk_usage.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,37512
+upstream/crates/rf-app/src/dock/actions.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11009
+upstream/crates/rf-app/src/dock/app_menu.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,42956
+upstream/crates/rf-app/src/dock/backdrop.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,26661
+upstream/crates/rf-app/src/dock/band_backdrop.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,39941
+upstream/crates/rf-app/src/dock/bin_feed.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,4137
+upstream/crates/rf-app/src/dock/cal_feed.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10850
+upstream/crates/rf-app/src/dock/cal_view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,28768
+upstream/crates/rf-app/src/dock/cc_card.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,3428
+upstream/crates/rf-app/src/dock/cc_model.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,109039
+upstream/crates/rf-app/src/dock/control.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,45884
+upstream/crates/rf-app/src/dock/control_centre.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,128010
+upstream/crates/rf-app/src/dock/corners.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,2597
+upstream/crates/rf-app/src/dock/drop_hint.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,11369
+upstream/crates/rf-app/src/dock/eject_panel.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,3279
+upstream/crates/rf-app/src/dock/eject_view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,14737
+upstream/crates/rf-app/src/dock/empty.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,23709
+upstream/crates/rf-app/src/dock/feedback.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,31977
+upstream/crates/rf-app/src/dock/gaps.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,3861
+upstream/crates/rf-app/src/dock/grow_head.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,24168
+upstream/crates/rf-app/src/dock/grow_host.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,55615
+upstream/crates/rf-app/src/dock/grow_view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,2108
+upstream/crates/rf-app/src/dock/host.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,205650
+upstream/crates/rf-app/src/dock/hover_preview.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,34992
+upstream/crates/rf-app/src/dock/hyperisland/mod.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,21071
+upstream/crates/rf-app/src/dock/hyperisland/open.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4254
+upstream/crates/rf-app/src/dock/hyperisland/sources.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,30440
+upstream/crates/rf-app/src/dock/hyperisland/view.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,39696
+upstream/crates/rf-app/src/dock/icon_levels.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,9015
+upstream/crates/rf-app/src/dock/icon_shadow.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,2050
+upstream/crates/rf-app/src/dock/icons.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,21117
+upstream/crates/rf-app/src/dock/island_menu.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,54086
+upstream/crates/rf-app/src/dock/jump_source.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13603
+upstream/crates/rf-app/src/dock/lang_hint.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,13406
+upstream/crates/rf-app/src/dock/left.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,53621
+upstream/crates/rf-app/src/dock/look.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,17940
+upstream/crates/rf-app/src/dock/middle.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,164286
+upstream/crates/rf-app/src/dock/mod.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,11695
+upstream/crates/rf-app/src/dock/notif_model.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15761
+upstream/crates/rf-app/src/dock/notif_state.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,5318
+upstream/crates/rf-app/src/dock/notif_view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,37730
+upstream/crates/rf-app/src/dock/own_pins.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,31325
+upstream/crates/rf-app/src/dock/panel.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,62981
+upstream/crates/rf-app/src/dock/panel_more.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,10654
+upstream/crates/rf-app/src/dock/panel_parts.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,4165
+upstream/crates/rf-app/src/dock/parts.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,27677
+upstream/crates/rf-app/src/dock/parts_status.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,15416
+upstream/crates/rf-app/src/dock/plan.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,70324
+upstream/crates/rf-app/src/dock/popup_win.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,2988
+upstream/crates/rf-app/src/dock/recent_apps.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,4248
+upstream/crates/rf-app/src/dock/reorder.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,53067
+upstream/crates/rf-app/src/dock/right.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,89085
+upstream/crates/rf-app/src/dock/search.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15366
+upstream/crates/rf-app/src/dock/side_card.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,5303
+upstream/crates/rf-app/src/dock/size_pref.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,145
+upstream/crates/rf-app/src/dock/size_slider.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,7389
+upstream/crates/rf-app/src/dock/snow_strip.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,6747
+upstream/crates/rf-app/src/dock/start.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,114884
+upstream/crates/rf-app/src/dock/start_button.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,60265
+upstream/crates/rf-app/src/dock/start_drag.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,44399
+upstream/crates/rf-app/src/dock/start_folder.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13042
+upstream/crates/rf-app/src/dock/start_home.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,37747
+upstream/crates/rf-app/src/dock/start_pane.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,29665
+upstream/crates/rf-app/src/dock/start_row.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,10021
+upstream/crates/rf-app/src/dock/status_card.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,8324
+upstream/crates/rf-app/src/dock/sys_menu.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,42115
+upstream/crates/rf-app/src/dock/sysstate.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,5679
+upstream/crates/rf-app/src/dock/task_feed.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6709
+upstream/crates/rf-app/src/dock/thin.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,49806
+upstream/crates/rf-app/src/dock/tone.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12236
+upstream/crates/rf-app/src/dock/tray_feed.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,69861
+upstream/crates/rf-app/src/dock/tray_overflow.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,13485
+upstream/crates/rf-app/src/dock/tray_panel.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,4919
+upstream/crates/rf-app/src/dock/tray_source.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,20794
+upstream/crates/rf-app/src/dock/tray_strip.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,76803
+upstream/crates/rf-app/src/dock/tray_tip.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,16424
+upstream/crates/rf-app/src/dock/weather_card.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,2902
+upstream/crates/rf-app/src/dock/weather_text.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3468
+upstream/crates/rf-app/src/dock_page.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,107877
+upstream/crates/rf-app/src/donate.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7429
+upstream/crates/rf-app/src/downloads_view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,52583
+upstream/crates/rf-app/src/emoji_panel/coverage.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2658
+upstream/crates/rf-app/src/emoji_panel/data.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,14008
+upstream/crates/rf-app/src/emoji_panel/grid.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15482
+upstream/crates/rf-app/src/emoji_panel/history.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,7475
+upstream/crates/rf-app/src/emoji_panel/host.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,20584
+upstream/crates/rf-app/src/emoji_panel/mod.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,351
+upstream/crates/rf-app/src/emoji_panel/query.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1890
+upstream/crates/rf-app/src/emoji_panel/search.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5129
+upstream/crates/rf-app/src/emoji_panel/tabs.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6280
+upstream/crates/rf-app/src/emoji_panel/view/clipboard.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14758
+upstream/crates/rf-app/src/emoji_panel/view/text.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7169
+upstream/crates/rf-app/src/emoji_panel/view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,37651
+upstream/crates/rf-app/src/fast_start.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,6070
+upstream/crates/rf-app/src/ferry.rs,rf-app,UI/GPUI: requires Android UI port,True,False,True,False,False,51655
+upstream/crates/rf-app/src/fluent_menu.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,115258
+upstream/crates/rf-app/src/flyout.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,7280
+upstream/crates/rf-app/src/folder_history.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14015
+upstream/crates/rf-app/src/folder_view/auto_cols.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,15691
+upstream/crates/rf-app/src/folder_view/compare.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,36958
+upstream/crates/rf-app/src/folder_view/file_age.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1315
+upstream/crates/rf-app/src/folder_view/fold_memory.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2994
+upstream/crates/rf-app/src/folder_view/photos.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,15610
+upstream/crates/rf-app/src/folder_view/prop_cols.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,65835
+upstream/crates/rf-app/src/folder_view/sel_duration.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,36041
+upstream/crates/rf-app/src/folder_view/shell_merge.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,14829
+upstream/crates/rf-app/src/folder_view/sort_ext.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,26333
+upstream/crates/rf-app/src/folder_view.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,868339
+upstream/crates/rf-app/src/ftp_ask.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,6154
+upstream/crates/rf-app/src/git_ui.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,17568
+upstream/crates/rf-app/src/glass.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,39159
+upstream/crates/rf-app/src/glass_watch.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,25271
+upstream/crates/rf-app/src/hash_panel.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,16634
+upstream/crates/rf-app/src/hd_history.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3626
+upstream/crates/rf-app/src/hotkey_field.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,5957
+upstream/crates/rf-app/src/hover_tip.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,31329
+upstream/crates/rf-app/src/hyperdownload.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,51026
+upstream/crates/rf-app/src/hyperdrive/account/field.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,4706
+upstream/crates/rf-app/src/hyperdrive/account.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,27797
+upstream/crates/rf-app/src/hyperdrive/mount.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,28092
+upstream/crates/rf-app/src/hyperdrive/transfer/edit.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14496
+upstream/crates/rf-app/src/hyperdrive/transfer/temp.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,9194
+upstream/crates/rf-app/src/hyperdrive/transfer.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,31445
+upstream/crates/rf-app/src/hyperdrive.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,39533
+upstream/crates/rf-app/src/i18n.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,950
+upstream/crates/rf-app/src/i18n_en.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,True,369113
+upstream/crates/rf-app/src/icon_theme.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,48821
+upstream/crates/rf-app/src/icons.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,15386
+upstream/crates/rf-app/src/image_cache.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,84737
+upstream/crates/rf-app/src/installer.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,62242
+upstream/crates/rf-app/src/keymap_editor.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,16587
+upstream/crates/rf-app/src/last_window.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,5963
+upstream/crates/rf-app/src/launch_prefetch.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5794
+upstream/crates/rf-app/src/layout_panel.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,15783
+upstream/crates/rf-app/src/layouts.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,19577
+upstream/crates/rf-app/src/lib.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,106218
+upstream/crates/rf-app/src/linux_stubs.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,19153
+upstream/crates/rf-app/src/liquid.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,35365
+upstream/crates/rf-app/src/logfile.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5469
+upstream/crates/rf-app/src/look/app.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,16150
+upstream/crates/rf-app/src/look/config.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,8291
+upstream/crates/rf-app/src/look/geometry.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5577
+upstream/crates/rf-app/src/look/ipc.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10059
+upstream/crates/rf-app/src/look/lyrics.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2518
+upstream/crates/rf-app/src/look/mod.rs,rf-app,UI/GPUI: requires Android UI port,True,False,True,False,False,21300
+upstream/crates/rf-app/src/look/stream.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1971
+upstream/crates/rf-app/src/look/system.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,9370
+upstream/crates/rf-app/src/look/trace.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,966
+upstream/crates/rf-app/src/look/viewer.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,9780
+upstream/crates/rf-app/src/look/viewers/archive.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,17077
+upstream/crates/rf-app/src/look/viewers/compare.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,32720
+upstream/crates/rf-app/src/look/viewers/csv.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,8560
+upstream/crates/rf-app/src/look/viewers/document.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,3412
+upstream/crates/rf-app/src/look/viewers/email.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,7825
+upstream/crates/rf-app/src/look/viewers/font.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,5007
+upstream/crates/rf-app/src/look/viewers/hex.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,10567
+upstream/crates/rf-app/src/look/viewers/image.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,31360
+upstream/crates/rf-app/src/look/viewers/info.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,True,16727
+upstream/crates/rf-app/src/look/viewers/markdown.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,21056
+upstream/crates/rf-app/src/look/viewers/mod.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1447
+upstream/crates/rf-app/src/look/viewers/pdf.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,12193
+upstream/crates/rf-app/src/look/viewers/rd_video.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6902
+upstream/crates/rf-app/src/look/viewers/text.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,39486
+upstream/crates/rf-app/src/look/viewers/text_select.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,9869
+upstream/crates/rf-app/src/look/viewers/video.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,62433
+upstream/crates/rf-app/src/look/viewers/zoom.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3501
+upstream/crates/rf-app/src/look/window.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,45208
+upstream/crates/rf-app/src/main.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,132
+upstream/crates/rf-app/src/multi_rename.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,16570
+upstream/crates/rf-app/src/nav_anim.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10277
+upstream/crates/rf-app/src/nav_touch.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,21370
+upstream/crates/rf-app/src/new_folders.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,6252
+upstream/crates/rf-app/src/notices.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,11443
+upstream/crates/rf-app/src/open_rules_page.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,15399
+upstream/crates/rf-app/src/ops.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,149599
+upstream/crates/rf-app/src/organizer/auto.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,18169
+upstream/crates/rf-app/src/organizer/editor.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,43754
+upstream/crates/rf-app/src/organizer/mod.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,29698
+upstream/crates/rf-app/src/organizer/page.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,8616
+upstream/crates/rf-app/src/organizer/preview.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,20278
+upstream/crates/rf-app/src/organizer/tests.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,12575
+upstream/crates/rf-app/src/picker.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,77518
+upstream/crates/rf-app/src/places.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,True,74169
+upstream/crates/rf-app/src/preview.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,112080
+upstream/crates/rf-app/src/preview_dock.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11005
+upstream/crates/rf-app/src/preview_trace.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6223
+upstream/crates/rf-app/src/preview_wide.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,10736
+upstream/crates/rf-app/src/program_launch.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,13948
+upstream/crates/rf-app/src/prompt.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,49447
+upstream/crates/rf-app/src/prop_chooser.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,13149
+upstream/crates/rf-app/src/properties_view.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,120286
+upstream/crates/rf-app/src/quick_commands.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,15182
+upstream/crates/rf-app/src/quick_jump.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,29875
+upstream/crates/rf-app/src/quick_search/bar_look.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,9588
+upstream/crates/rf-app/src/quick_search.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,136956
+upstream/crates/rf-app/src/quicklook.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11458
+upstream/crates/rf-app/src/recycle_settings_view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,16136
+upstream/crates/rf-app/src/recycle_text.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8804
+upstream/crates/rf-app/src/recycle_view.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,76430
+upstream/crates/rf-app/src/rtl.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,8830
+upstream/crates/rf-app/src/run_mode.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9362
+upstream/crates/rf-app/src/run_names.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7319
+upstream/crates/rf-app/src/search_kinds.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5786
+upstream/crates/rf-app/src/search_pipe.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,22497
+upstream/crates/rf-app/src/seasonal.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,28207
+upstream/crates/rf-app/src/seer.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12084
+upstream/crates/rf-app/src/select_box.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,36595
+upstream/crates/rf-app/src/settings.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,97936
+upstream/crates/rf-app/src/settings_find.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3095
+upstream/crates/rf-app/src/settings_nav.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,19417
+upstream/crates/rf-app/src/settings_related.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4666
+upstream/crates/rf-app/src/settings_reset.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,35335
+upstream/crates/rf-app/src/settings_rows.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12784
+upstream/crates/rf-app/src/settings_transfer.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,16677
+upstream/crates/rf-app/src/settings_view.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,424961
+upstream/crates/rf-app/src/sftp_ask.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,4237
+upstream/crates/rf-app/src/share.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,1166
+upstream/crates/rf-app/src/shelf_view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,10023
+upstream/crates/rf-app/src/shell/autoplay.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1205
+upstream/crates/rf-app/src/shell/cover.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,73790
+upstream/crates/rf-app/src/shell/desktop/actions.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,17830
+upstream/crates/rf-app/src/shell/desktop/args.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6514
+upstream/crates/rf-app/src/shell/desktop/choices.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6411
+upstream/crates/rf-app/src/shell/desktop/drop.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,16355
+upstream/crates/rf-app/src/shell/desktop/geometry.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9328
+upstream/crates/rf-app/src/shell/desktop/input.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,38418
+upstream/crates/rf-app/src/shell/desktop/label.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14728
+upstream/crates/rf-app/src/shell/desktop/label_shadow.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14456
+upstream/crates/rf-app/src/shell/desktop/links.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2549
+upstream/crates/rf-app/src/shell/desktop/menu_plan.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,33384
+upstream/crates/rf-app/src/shell/desktop/menupoint.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3527
+upstream/crates/rf-app/src/shell/desktop/menus.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,29890
+upstream/crates/rf-app/src/shell/desktop/mod.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,7742
+upstream/crates/rf-app/src/shell/desktop/names.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2068
+upstream/crates/rf-app/src/shell/desktop/open.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,10058
+upstream/crates/rf-app/src/shell/desktop/operations.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,46822
+upstream/crates/rf-app/src/shell/desktop/policy.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11266
+upstream/crates/rf-app/src/shell/desktop/rename_check.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6577
+upstream/crates/rf-app/src/shell/desktop/select.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,24876
+upstream/crates/rf-app/src/shell/desktop/shared.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,3357
+upstream/crates/rf-app/src/shell/desktop/size_keys.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,4412
+upstream/crates/rf-app/src/shell/desktop/source.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,23786
+upstream/crates/rf-app/src/shell/desktop/tile.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10584
+upstream/crates/rf-app/src/shell/desktop/typeahead.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5447
+upstream/crates/rf-app/src/shell/desktop/view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,87897
+upstream/crates/rf-app/src/shell/desktop/wall.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15982
+upstream/crates/rf-app/src/shell/exits.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9289
+upstream/crates/rf-app/src/shell/keylayer.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,66401
+upstream/crates/rf-app/src/shell/live.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,28570
+upstream/crates/rf-app/src/shell/lost_guard.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3965
+upstream/crates/rf-app/src/shell/mod.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5671
+upstream/crates/rf-app/src/shell/probe.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4102
+upstream/crates/rf-app/src/shell/startup.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4080
+upstream/crates/rf-app/src/shell/switcher/keys.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1808
+upstream/crates/rf-app/src/shell/switcher/mod.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,12352
+upstream/crates/rf-app/src/shell/switcher/view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,35147
+upstream/crates/rf-app/src/shell/taskbar_hide.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,21246
+upstream/crates/rf-app/src/shell/theme.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1937
+upstream/crates/rf-app/src/shell/timing.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5026
+upstream/crates/rf-app/src/shell/trayhost.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,17551
+upstream/crates/rf-app/src/shell_view.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,23403
+upstream/crates/rf-app/src/shellless.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10773
+upstream/crates/rf-app/src/sidebar_groups.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,15344
+upstream/crates/rf-app/src/sidebar_groups_view.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,True,False,False,14312
+upstream/crates/rf-app/src/sidebar_tree.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,87900
+upstream/crates/rf-app/src/snip/finish.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,13565
+upstream/crates/rf-app/src/snip/mod.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,28179
+upstream/crates/rf-app/src/snip/notice.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,16969
+upstream/crates/rf-app/src/snip/overlay.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,8556
+upstream/crates/rf-app/src/snip/plan.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,23466
+upstream/crates/rf-app/src/snip/toolbar.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,5484
+upstream/crates/rf-app/src/spring_load.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,18582
+upstream/crates/rf-app/src/state_api.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,8935
+upstream/crates/rf-app/src/status_center.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,180022
+upstream/crates/rf-app/src/stopped_drives.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,7035
+upstream/crates/rf-app/src/suggest.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,40272
+upstream/crates/rf-app/src/tags.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,10666
+upstream/crates/rf-app/src/taskbar_preview.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,8514
+upstream/crates/rf-app/src/tc_confirm.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,9472
+upstream/crates/rf-app/src/text_menu.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,3539
+upstream/crates/rf-app/src/theme.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,47026
+upstream/crates/rf-app/src/theme_bundle.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,9517
+upstream/crates/rf-app/src/themes/fonts.rs,rf-app,UI/GPUI: requires Android UI port,True,True,False,False,False,6550
+upstream/crates/rf-app/src/themes.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,18741
+upstream/crates/rf-app/src/themes_market.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11917
+upstream/crates/rf-app/src/thumb_cache.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,9944
+upstream/crates/rf-app/src/toolbar_layout.rs,rf-app,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13109
+upstream/crates/rf-app/src/torrent_choice.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,21582
+upstream/crates/rf-app/src/transfer_view.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,35791
+upstream/crates/rf-app/src/ui_font.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,2185
+upstream/crates/rf-app/src/ui_stall.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,2686
+upstream/crates/rf-app/src/undo.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,16963
+upstream/crates/rf-app/src/update_splash.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,10558
+upstream/crates/rf-app/src/usb_hotkey.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,10709
+upstream/crates/rf-app/src/video_thumb.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,30023
+upstream/crates/rf-app/src/video_thumb_helper.rs,rf-app,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11238
+upstream/crates/rf-app/src/whats_new.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,28803
+upstream/crates/rf-app/src/workspace.rs,rf-app,UI/GPUI: requires Android UI port,True,True,True,False,False,773548
+upstream/crates/rf-app/src/xwayland.rs,rf-app,UI/GPUI: requires Android UI port,True,False,False,False,False,4478
+upstream/crates/rf-archive/examples/extract_vs.rs,rf-archive,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2528
+upstream/crates/rf-archive/examples/locked_zip.rs,rf-archive,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,669
+upstream/crates/rf-archive/src/convert.rs,rf-archive,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,32480
+upstream/crates/rf-archive/src/edit.rs,rf-archive,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,62820
+upstream/crates/rf-archive/src/iso.rs,rf-archive,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6688
+upstream/crates/rf-archive/src/lib.rs,rf-archive,Windows/platform adapter: replace with Android equivalent,False,True,True,False,False,200550
+upstream/crates/rf-archive/src/names.rs,rf-archive,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7554
+upstream/crates/rf-archive/src/own.rs,rf-archive,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,23391
+upstream/crates/rf-archive/src/pardeflate.rs,rf-archive,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11246
+upstream/crates/rf-archive/src/parwrite.rs,rf-archive,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9630
+upstream/crates/rf-archive/src/rar.rs,rf-archive,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5418
+upstream/crates/rf-archive/src/timeconv.rs,rf-archive,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5457
+upstream/crates/rf-archive/src/tr.rs,rf-archive,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1115
+upstream/crates/rf-archive/src/volume.rs,rf-archive,Windows/platform adapter: replace with Android equivalent,False,True,True,False,False,19736
+upstream/crates/rf-archive/src/winrar.rs,rf-archive,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16886
+upstream/crates/rf-archive/src/zipwrite.rs,rf-archive,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,36401
+upstream/crates/rf-convert/src/audio.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,42779
+upstream/crates/rf-convert/src/doc.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,18789
+upstream/crates/rf-convert/src/doc_read.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,79382
+upstream/crates/rf-convert/src/doc_write.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,40558
+upstream/crates/rf-convert/src/lib.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,28597
+upstream/crates/rf-convert/src/mp3.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,67152
+upstream/crates/rf-convert/src/mp3_tables.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,21539
+upstream/crates/rf-convert/src/pdf.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,59761
+upstream/crates/rf-convert/src/picture_more.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,27245
+upstream/crates/rf-convert/src/table.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,35767
+upstream/crates/rf-convert/src/table_out.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,20889
+upstream/crates/rf-convert/src/text.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,27504
+upstream/crates/rf-convert/src/video.rs,rf-convert,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,28241
+upstream/crates/rf-core/examples/sortkeys_probe.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3409
+upstream/crates/rf-core/examples/textload_bench.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,569
+upstream/crates/rf-core/src/addrcmd.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,25708
+upstream/crates/rf-core/src/cliphist/mod.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,382
+upstream/crates/rf-core/src/cliphist/privacy.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4900
+upstream/crates/rf-core/src/cliphist/store.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12969
+upstream/crates/rf-core/src/dcjpeg.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,33986
+upstream/crates/rf-core/src/desktop/arrival.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13657
+upstream/crates/rf-core/src/desktop/corners.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6371
+upstream/crates/rf-core/src/desktop/cover/activation.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3814
+upstream/crates/rf-core/src/desktop/cover/bare.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9506
+upstream/crates/rf-core/src/desktop/cover/geometry.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13148
+upstream/crates/rf-core/src/desktop/cover/mod.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1334
+upstream/crates/rf-core/src/desktop/cover/plan.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7610
+upstream/crates/rf-core/src/desktop/cover/showdesktop.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13917
+upstream/crates/rf-core/src/desktop/cover/zorder.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,20787
+upstream/crates/rf-core/src/desktop/geom.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4922
+upstream/crates/rf-core/src/desktop/grid.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,22230
+upstream/crates/rf-core/src/desktop/import.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13852
+upstream/crates/rf-core/src/desktop/items.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,29647
+upstream/crates/rf-core/src/desktop/layout.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,61539
+upstream/crates/rf-core/src/desktop/mod.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2000
+upstream/crates/rf-core/src/desktop/placement.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,22514
+upstream/crates/rf-core/src/desktop/registry.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6072
+upstream/crates/rf-core/src/desktop/store.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,22801
+upstream/crates/rf-core/src/desktop/virtuals.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14243
+upstream/crates/rf-core/src/desktop/wallpaper.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,32839
+upstream/crates/rf-core/src/emoji.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2697
+upstream/crates/rf-core/src/entry.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,33150
+upstream/crates/rf-core/src/filediff.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,25098
+upstream/crates/rf-core/src/format.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,24651
+upstream/crates/rf-core/src/freedesktop_trash.rs,rf-core,Other desktop adapter: selective reuse/replace,False,False,True,False,False,49028
+upstream/crates/rf-core/src/history.rs,rf-core,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,37317
+upstream/crates/rf-core/src/hotkey.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13999
+upstream/crates/rf-core/src/hyperdrive.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4186
+upstream/crates/rf-core/src/ical.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,23432
+upstream/crates/rf-core/src/lib.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2200
+upstream/crates/rf-core/src/media_duration.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,34133
+upstream/crates/rf-core/src/namefilter.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6444
+upstream/crates/rf-core/src/navtree.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,95227
+upstream/crates/rf-core/src/openrules.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12851
+upstream/crates/rf-core/src/organize/mod.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1270
+upstream/crates/rf-core/src/organize/plan.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,45040
+upstream/crates/rf-core/src/organize/rule.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,22758
+upstream/crates/rf-core/src/organize/safety.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14151
+upstream/crates/rf-core/src/organize/store.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12583
+upstream/crates/rf-core/src/organize/summary.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10007
+upstream/crates/rf-core/src/panecompare.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,19545
+upstream/crates/rf-core/src/previewpane.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,40194
+upstream/crates/rf-core/src/proofs.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2047
+upstream/crates/rf-core/src/propcols.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,38136
+upstream/crates/rf-core/src/recycle_bin.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,44473
+upstream/crates/rf-core/src/rename.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,32681
+upstream/crates/rf-core/src/shelf.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2301
+upstream/crates/rf-core/src/sort.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,56205
+upstream/crates/rf-core/src/sortkeys.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,19045
+upstream/crates/rf-core/src/tags.rs,rf-core,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,23979
+upstream/crates/rf-core/src/textload.rs,rf-core,Windows/platform adapter: replace with Android equivalent,False,True,True,False,False,9215
+upstream/crates/rf-core/src/thumbcache.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7216
+upstream/crates/rf-core/src/touched.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,17753
+upstream/crates/rf-core/src/tr.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1115
+upstream/crates/rf-core/src/transfer.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,53613
+upstream/crates/rf-core/src/treecompare.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,29201
+upstream/crates/rf-core/src/treemap.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5959
+upstream/crates/rf-core/src/wintags.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4340
+upstream/crates/rf-core/tests/properties.rs,rf-core,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3265
+upstream/crates/rf-dialog/build.rs,rf-dialog,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3325
+upstream/crates/rf-dialog/examples/print_pdf.rs,rf-dialog,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2568
+upstream/crates/rf-dialog/examples/probe.rs,rf-dialog,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7649
+upstream/crates/rf-dialog/src/ipc.rs,rf-dialog,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14789
+upstream/crates/rf-dialog/src/lib.rs,rf-dialog,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,80576
+upstream/crates/rf-dialog/src/proto.rs,rf-dialog,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15244
+upstream/crates/rf-elevate/build.rs,rf-elevate,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2314
+upstream/crates/rf-elevate/examples/elevate_probe.rs,rf-elevate,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4860
+upstream/crates/rf-elevate/src/lib.rs,rf-elevate,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,34876
+upstream/crates/rf-elevate/src/main.rs,rf-elevate,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,813
+upstream/crates/rf-elevate/src/win.rs,rf-elevate,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,54072
+upstream/crates/rf-elevate/src/wire.rs,rf-elevate,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,18761
+upstream/crates/rf-glass/build.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6195
+upstream/crates/rf-glass/src/capture.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,38429
+upstream/crates/rf-glass/src/check.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,38955
+upstream/crates/rf-glass/src/cover.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,21166
+upstream/crates/rf-glass/src/crossproc.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,35938
+upstream/crates/rf-glass/src/engine.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,164147
+upstream/crates/rf-glass/src/geom.rs,rf-glass,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6839
+upstream/crates/rf-glass/src/gpu.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,52689
+upstream/crates/rf-glass/src/lens.rs,rf-glass,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10420
+upstream/crates/rf-glass/src/lens_tests.rs,rf-glass,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,21630
+upstream/crates/rf-glass/src/lib.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,54869
+upstream/crates/rf-glass/src/look_tests.rs,rf-glass,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,20915
+upstream/crates/rf-glass/src/luma.rs,rf-glass,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9152
+upstream/crates/rf-glass/src/rest.rs,rf-glass,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,19295
+upstream/crates/rf-glass/src/retry.rs,rf-glass,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4192
+upstream/crates/rf-glass/src/reveal.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,15738
+upstream/crates/rf-glass/src/shape_tests.rs,rf-glass,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,23766
+upstream/crates/rf-glass/src/spring.rs,rf-glass,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14462
+upstream/crates/rf-glass/src/tests.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,69787
+upstream/crates/rf-glass/src/watch.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4044
+upstream/crates/rf-glass/src/wgc.rs,rf-glass,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,52421
+upstream/crates/rf-i18n/build.rs,rf-i18n,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3545
+upstream/crates/rf-i18n/src/lib.rs,rf-i18n,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,32918
+upstream/crates/rf-jxl/src/ans.rs,rf-jxl,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,22889
+upstream/crates/rf-jxl/src/bits.rs,rf-jxl,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4973
+upstream/crates/rf-jxl/src/lib.rs,rf-jxl,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,27018
+upstream/crates/rf-jxl/src/modular.rs,rf-jxl,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9156
+upstream/crates/rf-jxl/src/par.rs,rf-jxl,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1630
+upstream/crates/rf-jxl/src/vardct.rs,rf-jxl,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,29474
+upstream/crates/rf-jxl/src/xyb.rs,rf-jxl,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6182
+upstream/crates/rf-jxl/tests/roundtrip.rs,rf-jxl,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13518
+upstream/crates/rf-launcher/build.rs,rf-launcher,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3285
+upstream/crates/rf-launcher/src/directlook.rs,rf-launcher,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1568
+upstream/crates/rf-launcher/src/main.rs,rf-launcher,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1983
+upstream/crates/rf-launcher/src/open.rs,rf-launcher,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,17704
+upstream/crates/rf-linux/src/collate.rs,rf-linux,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11109
+upstream/crates/rf-linux/src/convert_documents.rs,rf-linux,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8132
+upstream/crates/rf-linux/src/devices.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,17723
+upstream/crates/rf-linux/src/gvfs.rs,rf-linux,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,19295
+upstream/crates/rf-linux/src/inotify.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,8178
+upstream/crates/rf-linux/src/lib.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,6859
+upstream/crates/rf-linux/src/lockers.rs,rf-linux,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11872
+upstream/crates/rf-linux/src/openwith.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,31095
+upstream/crates/rf-linux/src/ops.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,29912
+upstream/crates/rf-linux/src/platform/diskusage.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,25376
+upstream/crates/rf-linux/src/platform/duplicates.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,29209
+upstream/crates/rf-linux/src/platform/props.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,20331
+upstream/crates/rf-linux/src/platform.rs,rf-linux,UI/GPUI: requires Android UI port,True,False,True,False,False,263502
+upstream/crates/rf-linux/src/recent.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,7576
+upstream/crates/rf-linux/src/search.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,12183
+upstream/crates/rf-linux/src/stubs.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,76539
+upstream/crates/rf-linux/src/thumbnails.rs,rf-linux,Other desktop adapter: selective reuse/replace,False,False,True,False,False,18017
+upstream/crates/rf-mac/src/archive.rs,rf-mac,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,16861
+upstream/crates/rf-mac/src/bin/uniffi-bindgen.rs,rf-mac,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,48
+upstream/crates/rf-mac/src/diskusage.rs,rf-mac,Other desktop adapter: selective reuse/replace,False,False,True,False,False,22935
+upstream/crates/rf-mac/src/ferry.rs,rf-mac,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15758
+upstream/crates/rf-mac/src/lib.rs,rf-mac,Other desktop adapter: selective reuse/replace,False,False,True,False,False,36004
+upstream/crates/rf-mac/src/namequery.rs,rf-mac,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7146
+upstream/crates/rf-mac/src/organize.rs,rf-mac,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10128
+upstream/crates/rf-mac/src/rename.rs,rf-mac,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4812
+upstream/crates/rf-mac/src/search.rs,rf-mac,Other desktop adapter: selective reuse/replace,False,False,True,False,False,6542
+upstream/crates/rf-mac/src/updates.rs,rf-mac,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4690
+upstream/crates/rf-nearby/src/discovery.rs,rf-nearby,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5719
+upstream/crates/rf-nearby/src/identity.rs,rf-nearby,Other desktop adapter: selective reuse/replace,False,False,True,False,False,3731
+upstream/crates/rf-nearby/src/lib.rs,rf-nearby,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,35745
+upstream/crates/rf-nearby/src/proto.rs,rf-nearby,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7537
+upstream/crates/rf-nearby/src/tls.rs,rf-nearby,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5496
+upstream/crates/rf-nearby/src/transfer.rs,rf-nearby,Other desktop adapter: selective reuse/replace,False,False,True,False,False,48031
+upstream/crates/rf-nearby/src/trust.rs,rf-nearby,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3303
+upstream/crates/rf-nearby/tests/loopback.rs,rf-nearby,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15816
+upstream/crates/rf-player/examples/decode_bench.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1054
+upstream/crates/rf-player/examples/play_window.rs,rf-player,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5598
+upstream/crates/rf-player/examples/wasapi_check.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,620
+upstream/crates/rf-player/src/audio_out.rs,rf-player,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,10766
+upstream/crates/rf-player/src/clock.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,700
+upstream/crates/rf-player/src/convert.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8508
+upstream/crates/rf-player/src/lib.rs,rf-player,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1208
+upstream/crates/rf-player/src/player.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10598
+upstream/crates/rf-player/src/png.rs,rf-player,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4353
+upstream/crates/rf-player/src/present.rs,rf-player,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16916
+upstream/crates/rf-player/src/source.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6765
+upstream/crates/rf-player/src/stream.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7483
+upstream/crates/rf-player/tests/convert.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1300
+upstream/crates/rf-player/tests/mp3.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4049
+upstream/crates/rf-player/tests/player.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2103
+upstream/crates/rf-player/tests/present.rs,rf-player,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1697
+upstream/crates/rf-player/tests/source.rs,rf-player,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3952
+upstream/crates/rf-settings/src/appearance.rs,rf-settings,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1379
+upstream/crates/rf-settings/src/dock_parts.rs,rf-settings,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3673
+upstream/crates/rf-settings/src/lib.rs,rf-settings,UI/GPUI: requires Android UI port,True,False,True,False,False,193362
+upstream/crates/rf-settings/src/merge.rs,rf-settings,Windows/platform adapter: replace with Android equivalent,False,True,True,False,False,27798
+upstream/crates/rf-settings/src/quick_command.rs,rf-settings,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1688
+upstream/crates/rf-settings/src/size_pref.rs,rf-settings,Windows/platform adapter: replace with Android equivalent,False,True,True,False,False,415
+upstream/crates/rf-settings/src/size_pref_win.rs,rf-settings,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10137
+upstream/crates/rf-shellguard/build.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2224
+upstream/crates/rf-shellguard/examples/taskbar_probe.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4871
+upstream/crates/rf-shellguard/src/beside.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13079
+upstream/crates/rf-shellguard/src/cli.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10855
+upstream/crates/rf-shellguard/src/dryrun.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8672
+upstream/crates/rf-shellguard/src/fakes.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13906
+upstream/crates/rf-shellguard/src/json.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13725
+upstream/crates/rf-shellguard/src/lib.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1731
+upstream/crates/rf-shellguard/src/machine.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,29550
+upstream/crates/rf-shellguard/src/machine_tests.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,37472
+upstream/crates/rf-shellguard/src/main.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8400
+upstream/crates/rf-shellguard/src/messages.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2765
+upstream/crates/rf-shellguard/src/paths.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4574
+upstream/crates/rf-shellguard/src/runner.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11212
+upstream/crates/rf-shellguard/src/runner_tests.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,31014
+upstream/crates/rf-shellguard/src/statefile.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,26881
+upstream/crates/rf-shellguard/src/sys.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8104
+upstream/crates/rf-shellguard/src/tbbeside_tests.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15059
+upstream/crates/rf-shellguard/src/tbctl.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,58019
+upstream/crates/rf-shellguard/src/tbctl_tests.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,27591
+upstream/crates/rf-shellguard/src/tbedge_tests.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,43795
+upstream/crates/rf-shellguard/src/tbfakes.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13420
+upstream/crates/rf-shellguard/src/tbmodel.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,26618
+upstream/crates/rf-shellguard/src/tbwork.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,40379
+upstream/crates/rf-shellguard/src/win/console.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1136
+upstream/crates/rf-shellguard/src/win/hotkey.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8148
+upstream/crates/rf-shellguard/src/win/link.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2206
+upstream/crates/rf-shellguard/src/win/mod.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1365
+upstream/crates/rf-shellguard/src/win/procs.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,23453
+upstream/crates/rf-shellguard/src/win/registry.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2063
+upstream/crates/rf-shellguard/src/win/session.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9236
+upstream/crates/rf-shellguard/src/win/signals.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,509
+upstream/crates/rf-shellguard/src/win/taskbar.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,346
+upstream/crates/rf-shellguard/src/win/tbwin.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9402
+upstream/crates/rf-shellguard/src/win/ui.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1163
+upstream/crates/rf-shellguard/src/win/workarea.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6236
+upstream/crates/rf-shellguard/src/winro.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4718
+upstream/crates/rf-shellguard/tests/dryrun_proof.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9386
+upstream/crates/rf-shellguard/tests/real_escape.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4347
+upstream/crates/rf-shellguard/tests/real_link.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2384
+upstream/crates/rf-shellguard/tests/real_procs.rs,rf-shellguard,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8672
+upstream/crates/rf-shellguard/tests/tb_static.rs,rf-shellguard,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5589
+upstream/crates/rf-startup/src/approved.rs,rf-startup,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5302
+upstream/crates/rf-startup/src/collect.rs,rf-startup,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,40148
+upstream/crates/rf-startup/src/command.rs,rf-startup,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,24878
+upstream/crates/rf-startup/src/lib.rs,rf-startup,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1300
+upstream/crates/rf-startup/src/model.rs,rf-startup,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13012
+upstream/crates/rf-startup/src/plan.rs,rf-startup,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,41334
+upstream/crates/rf-startup/src/run.rs,rf-startup,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,30511
+upstream/crates/rf-startup/src/runonce.rs,rf-startup,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2301
+upstream/crates/rf-ui/src/assets.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,1624
+upstream/crates/rf-ui/src/dialog.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,9871
+upstream/crates/rf-ui/src/glass.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,4818
+upstream/crates/rf-ui/src/icons.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,19017
+upstream/crates/rf-ui/src/init.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,2402
+upstream/crates/rf-ui/src/input/accessibility.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,5491
+upstream/crates/rf-ui/src/input/field.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,9366
+upstream/crates/rf-ui/src/input/keys.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,11078
+upstream/crates/rf-ui/src/input/layout.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,31656
+upstream/crates/rf-ui/src/input/mod.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,1894
+upstream/crates/rf-ui/src/input/multiple.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,5854
+upstream/crates/rf-ui/src/input/state.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,17514
+upstream/crates/rf-ui/src/input/textarea.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,5010
+upstream/crates/rf-ui/src/input/visual.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,10540
+upstream/crates/rf-ui/src/keys.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,1637
+upstream/crates/rf-ui/src/layout.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,1491
+upstream/crates/rf-ui/src/lib.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,585
+upstream/crates/rf-ui/src/look.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,5678
+upstream/crates/rf-ui/src/motion.rs,rf-ui,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1903
+upstream/crates/rf-ui/src/root/frame.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,6335
+upstream/crates/rf-ui/src/root.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,4240
+upstream/crates/rf-ui/src/scrollable.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,1453
+upstream/crates/rf-ui/src/scrollbar.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,24210
+upstream/crates/rf-ui/src/selection.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,29306
+upstream/crates/rf-ui/src/size.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,5339
+upstream/crates/rf-ui/src/text.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,69257
+upstream/crates/rf-ui/src/theme.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,4496
+upstream/crates/rf-ui/src/title_bar.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,True,False,False,11525
+upstream/crates/rf-ui/src/toggle.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,4222
+upstream/crates/rf-ui/src/tokens.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,10628
+upstream/crates/rf-ui/src/tooltip.rs,rf-ui,UI/GPUI: requires Android UI port,True,False,False,False,False,3122
+upstream/crates/rf-ui/src/winapi.rs,rf-ui,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1118
+upstream/crates/rf-win/examples/assoc_handlers.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1401
+upstream/crates/rf-win/examples/copy_bench.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11105
+upstream/crates/rf-win/examples/copy_parts.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12392
+upstream/crates/rf-win/examples/copy_vs.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1954
+upstream/crates/rf-win/examples/copybench.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3074
+upstream/crates/rf-win/examples/crashcopy.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1006
+upstream/crates/rf-win/examples/cursor_blur_bench.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2125
+upstream/crates/rf-win/examples/desktop_icons_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5753
+upstream/crates/rf-win/examples/desktop_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13389
+upstream/crates/rf-win/examples/dirsize_bench.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1991
+upstream/crates/rf-win/examples/diskusage_bench.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11962
+upstream/crates/rf-win/examples/diskusage_mem.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1698
+upstream/crates/rf-win/examples/dock_cost.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,21113
+upstream/crates/rf-win/examples/dock_icon_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9044
+upstream/crates/rf-win/examples/dock_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5678
+upstream/crates/rf-win/examples/dock_say.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,579
+upstream/crates/rf-win/examples/dock_size_live_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6723
+upstream/crates/rf-win/examples/dock_size_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3808
+upstream/crates/rf-win/examples/dockmenu_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9049
+upstream/crates/rf-win/examples/drag_object_cost.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2054
+upstream/crates/rf-win/examples/dragimage_probe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6418
+upstream/crates/rf-win/examples/eject_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,318
+upstream/crates/rf-win/examples/embedded_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4017
+upstream/crates/rf-win/examples/glass_capture_check.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,10097
+upstream/crates/rf-win/examples/glass_cover_probe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1373
+upstream/crates/rf-win/examples/glass_session_cost.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16306
+upstream/crates/rf-win/examples/glass_shot.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13294
+upstream/crates/rf-win/examples/grow_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2939
+upstream/crates/rf-win/examples/handover_probe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,17880
+upstream/crates/rf-win/examples/holders_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,861
+upstream/crates/rf-win/examples/index_build.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1528
+upstream/crates/rf-win/examples/index_mem.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1763
+upstream/crates/rf-win/examples/indexer_follow.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2519
+upstream/crates/rf-win/examples/jumplist_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,18054
+upstream/crates/rf-win/examples/launch_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1694
+upstream/crates/rf-win/examples/list_bench.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4418
+upstream/crates/rf-win/examples/menu_rows.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1170
+upstream/crates/rf-win/examples/menufix_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4578
+upstream/crates/rf-win/examples/mft_enum_probe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3535
+upstream/crates/rf-win/examples/mft_index.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2129
+upstream/crates/rf-win/examples/monitors_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3849
+upstream/crates/rf-win/examples/move_many.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2274
+upstream/crates/rf-win/examples/open_handover_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4417
+upstream/crates/rf-win/examples/photos_motw.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8566
+upstream/crates/rf-win/examples/popup_frame_probe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4823
+upstream/crates/rf-win/examples/preview_latency.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,34673
+upstream/crates/rf-win/examples/propcols_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4249
+upstream/crates/rf-win/examples/psd_thumb.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1172
+upstream/crates/rf-win/examples/recycle_bench.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3838
+upstream/crates/rf-win/examples/recycle_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2674
+upstream/crates/rf-win/examples/resumecopy.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1696
+upstream/crates/rf-win/examples/search_bench.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2664
+upstream/crates/rf-win/examples/search_vs.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4864
+upstream/crates/rf-win/examples/shell_gaps_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3889
+upstream/crates/rf-win/examples/shell_live_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3900
+upstream/crates/rf-win/examples/smallcopy.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4627
+upstream/crates/rf-win/examples/snip_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6264
+upstream/crates/rf-win/examples/start_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3324
+upstream/crates/rf-win/examples/startdrag_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3628
+upstream/crates/rf-win/examples/startup_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4287
+upstream/crates/rf-win/examples/switcher_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4051
+upstream/crates/rf-win/examples/sysstatus_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6074
+upstream/crates/rf-win/examples/tasklist.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,613
+upstream/crates/rf-win/examples/thread_cpu.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4262
+upstream/crates/rf-win/examples/thread_wakes.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2456
+upstream/crates/rf-win/examples/thumb_disk_bench.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4558
+upstream/crates/rf-win/examples/toasts_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6270
+upstream/crates/rf-win/examples/transfer_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4958
+upstream/crates/rf-win/examples/tray_late_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9130
+upstream/crates/rf-win/examples/tray_spy.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,30863
+upstream/crates/rf-win/examples/tray_strip_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5126
+upstream/crates/rf-win/examples/trayhost_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6344
+upstream/crates/rf-win/examples/usn_probe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4732
+upstream/crates/rf-win/examples/versions.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2952
+upstream/crates/rf-win/examples/walk_ids.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1741
+upstream/crates/rf-win/examples/weather_location_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4633
+upstream/crates/rf-win/examples/weather_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,681
+upstream/crates/rf-win/examples/window_leak.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3028
+upstream/crates/rf-win/examples/winkey_probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3197
+upstream/crates/rf-win/examples/winmove_probe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2987
+upstream/crates/rf-win/examples/zoomwatch_probe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3686
+upstream/crates/rf-win/src/accent.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8208
+upstream/crates/rf-win/src/activate.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14956
+upstream/crates/rf-win/src/app_icon.rs,rf-win,UI/GPUI: requires Android UI port,True,True,False,False,False,9286
+upstream/crates/rf-win/src/apppkg/vector.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,True,24417
+upstream/crates/rf-win/src/apppkg.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,True,38632
+upstream/crates/rf-win/src/apps.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,34893
+upstream/crates/rf-win/src/apps_direct.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8426
+upstream/crates/rf-win/src/appvolume.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,37242
+upstream/crates/rf-win/src/autoplay.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2623
+upstream/crates/rf-win/src/bench.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,44184
+upstream/crates/rf-win/src/cert.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2873
+upstream/crates/rf-win/src/clipboard.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,18068
+upstream/crates/rf-win/src/cliphist/caret.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9885
+upstream/crates/rf-win/src/cliphist/listener.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8532
+upstream/crates/rf-win/src/cliphist/mod.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3841
+upstream/crates/rf-win/src/cliphist/paste.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,17134
+upstream/crates/rf-win/src/cliphist/read.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5813
+upstream/crates/rf-win/src/collate.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8676
+upstream/crates/rf-win/src/compat.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8687
+upstream/crates/rf-win/src/complete.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3093
+upstream/crates/rf-win/src/convert.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15522
+upstream/crates/rf-win/src/convert_audio.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14202
+upstream/crates/rf-win/src/convert_documents.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,16075
+upstream/crates/rf-win/src/convert_video.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,41599
+upstream/crates/rf-win/src/ctxmenu.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,114799
+upstream/crates/rf-win/src/cursor_blur.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,80455
+upstream/crates/rf-win/src/datefmt.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5430
+upstream/crates/rf-win/src/dc_thumb.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,19369
+upstream/crates/rf-win/src/default_fm.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,29085
+upstream/crates/rf-win/src/default_fm_undo.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9152
+upstream/crates/rf-win/src/design.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,22578
+upstream/crates/rf-win/src/desktop/bare.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,10159
+upstream/crates/rf-win/src/desktop/binwatch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4079
+upstream/crates/rf-win/src/desktop/cornerpatch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,10074
+upstream/crates/rf-win/src/desktop/cover.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,37636
+upstream/crates/rf-win/src/desktop/explorer_icons.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14233
+upstream/crates/rf-win/src/desktop/import.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,10041
+upstream/crates/rf-win/src/desktop/items.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,40563
+upstream/crates/rf-win/src/desktop/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11939
+upstream/crates/rf-win/src/desktop/monitors.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9354
+upstream/crates/rf-win/src/desktop/registry.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2370
+upstream/crates/rf-win/src/desktop/regnotify.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6751
+upstream/crates/rf-win/src/desktop/render.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,31051
+upstream/crates/rf-win/src/desktop/shared_delete.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8370
+upstream/crates/rf-win/src/desktop/showdesktop.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,15092
+upstream/crates/rf-win/src/desktop/themewall.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7015
+upstream/crates/rf-win/src/desktop/wallcache.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11140
+upstream/crates/rf-win/src/desktop/wallhost.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,67324
+upstream/crates/rf-win/src/desktop/wallpaper.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,19270
+upstream/crates/rf-win/src/desktop/wallwatch.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11468
+upstream/crates/rf-win/src/desktop_colour.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7998
+upstream/crates/rf-win/src/device_eject.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11765
+upstream/crates/rf-win/src/dialog_reg.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5617
+upstream/crates/rf-win/src/dialogs.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9765
+upstream/crates/rf-win/src/diskusage.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,51113
+upstream/crates/rf-win/src/dnd.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,46049
+upstream/crates/rf-win/src/dock/appmenu.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,26986
+upstream/crates/rf-win/src/dock/attention.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13273
+upstream/crates/rf-win/src/dock/badges.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14364
+upstream/crates/rf-win/src/dock/band.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,20532
+upstream/crates/rf-win/src/dock/band_backdrop.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,56260
+upstream/crates/rf-win/src/dock/calendar.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,35606
+upstream/crates/rf-win/src/dock/clock.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,18789
+upstream/crates/rf-win/src/dock/corners.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14768
+upstream/crates/rf-win/src/dock/covered.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4523
+upstream/crates/rf-win/src/dock/dragkeys.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,462
+upstream/crates/rf-win/src/dock/empty_spot.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4838
+upstream/crates/rf-win/src/dock/fullscreen.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,42842
+upstream/crates/rf-win/src/dock/gaps.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,27311
+upstream/crates/rf-win/src/dock/ghost.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7424
+upstream/crates/rf-win/src/dock/grow.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,56900
+upstream/crates/rf-win/src/dock/grow_panels.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,31750
+upstream/crates/rf-win/src/dock/hit.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,15910
+upstream/crates/rf-win/src/dock/hover.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5031
+upstream/crates/rf-win/src/dock/hyperisland/notice.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,18357
+upstream/crates/rf-win/src/dock/hyperisland/pipe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9191
+upstream/crates/rf-win/src/dock/hyperisland.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,28851
+upstream/crates/rf-win/src/dock/icon_shadow.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7197
+upstream/crates/rf-win/src/dock/iconload.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,43254
+upstream/crates/rf-win/src/dock/iconpick.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,24124
+upstream/crates/rf-win/src/dock/icons.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,24767
+upstream/crates/rf-win/src/dock/iconwatch.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8451
+upstream/crates/rf-win/src/dock/identity.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,28119
+upstream/crates/rf-win/src/dock/island.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,26555
+upstream/crates/rf-win/src/dock/lang_hint.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,31895
+upstream/crates/rf-win/src/dock/launch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,30991
+upstream/crates/rf-win/src/dock/layout.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,46250
+upstream/crates/rf-win/src/dock/linkicon.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9116
+upstream/crates/rf-win/src/dock/magnify.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,31822
+upstream/crates/rf-win/src/dock/mod.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,15290
+upstream/crates/rf-win/src/dock/model.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,68652
+upstream/crates/rf-win/src/dock/monitors.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,39314
+upstream/crates/rf-win/src/dock/ownpins.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,66650
+upstream/crates/rf-win/src/dock/panel.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,52267
+upstream/crates/rf-win/src/dock/pinorder.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12136
+upstream/crates/rf-win/src/dock/pins.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,47167
+upstream/crates/rf-win/src/dock/power.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16822
+upstream/crates/rf-win/src/dock/preview.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,56611
+upstream/crates/rf-win/src/dock/recents.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,19201
+upstream/crates/rf-win/src/dock/resample.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,20008
+upstream/crates/rf-win/src/dock/size.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14201
+upstream/crates/rf-win/src/dock/size_live.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,43476
+upstream/crates/rf-win/src/dock/spring.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11804
+upstream/crates/rf-win/src/dock/startapps.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6126
+upstream/crates/rf-win/src/dock/startdrag.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,80656
+upstream/crates/rf-win/src/dock/startkeys.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15219
+upstream/crates/rf-win/src/dock/startlist.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,20298
+upstream/crates/rf-win/src/dock/startpage.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,38071
+upstream/crates/rf-win/src/dock/startpane.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14670
+upstream/crates/rf-win/src/dock/startpins.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,51766
+upstream/crates/rf-win/src/dock/startrecent.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,22379
+upstream/crates/rf-win/src/dock/startuser.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9946
+upstream/crates/rf-win/src/dock/status_order.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,20905
+upstream/crates/rf-win/src/dock/system.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,85964
+upstream/crates/rf-win/src/dock/taskmgr.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9016
+upstream/crates/rf-win/src/dock/thin.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,63218
+upstream/crates/rf-win/src/dock/toastpos.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13717
+upstream/crates/rf-win/src/dock/tray_order.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,35488
+upstream/crates/rf-win/src/dock/tray_strip.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,70950
+upstream/crates/rf-win/src/dock/tray_tip.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,17566
+upstream/crates/rf-win/src/dock/triggers.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6463
+upstream/crates/rf-win/src/dock/winmove.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,19760
+upstream/crates/rf-win/src/dock/winops.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13809
+upstream/crates/rf-win/src/dock/zoomwatch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,28588
+upstream/crates/rf-win/src/docs/binary.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,31396
+upstream/crates/rf-win/src/docs/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,46120
+upstream/crates/rf-win/src/drives.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,36908
+upstream/crates/rf-win/src/duplicates.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,29893
+upstream/crates/rf-win/src/editors.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,18822
+upstream/crates/rf-win/src/elf.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,True,8873
+upstream/crates/rf-win/src/embedded_thumb.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,36948
+upstream/crates/rf-win/src/emoji.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1617
+upstream/crates/rf-win/src/encoding.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3374
+upstream/crates/rf-win/src/engine_guard.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,22509
+upstream/crates/rf-win/src/ethernet.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8149
+upstream/crates/rf-win/src/everything.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,19436
+upstream/crates/rf-win/src/explorer_catch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11935
+upstream/crates/rf-win/src/extpin.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4748
+upstream/crates/rf-win/src/fastcopy.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,113202
+upstream/crates/rf-win/src/fastdelete.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11142
+upstream/crates/rf-win/src/fastrecycle.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,26267
+upstream/crates/rf-win/src/fileactions.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7464
+upstream/crates/rf-win/src/fileinfo.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,24112
+upstream/crates/rf-win/src/fileops.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,95947
+upstream/crates/rf-win/src/folder_custom.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,18414
+upstream/crates/rf-win/src/folder_procs.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4246
+upstream/crates/rf-win/src/foldersize.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,57893
+upstream/crates/rf-win/src/fp_guard.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8440
+upstream/crates/rf-win/src/ftp.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,True,41039
+upstream/crates/rf-win/src/git.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,95928
+upstream/crates/rf-win/src/git_program.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,15503
+upstream/crates/rf-win/src/handover.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,53486
+upstream/crates/rf-win/src/hash.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4741
+upstream/crates/rf-win/src/helper.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4953
+upstream/crates/rf-win/src/holders.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13727
+upstream/crates/rf-win/src/hotkey.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,10800
+upstream/crates/rf-win/src/indexer.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,49987
+upstream/crates/rf-win/src/inputlang/search.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3448
+upstream/crates/rf-win/src/inputlang.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,51908
+upstream/crates/rf-win/src/internet_shortcut.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14695
+upstream/crates/rf-win/src/journal.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5140
+upstream/crates/rf-win/src/jumplist.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12824
+upstream/crates/rf-win/src/jumplists/appid.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,20879
+upstream/crates/rf-win/src/jumplists/custom.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12117
+upstream/crates/rf-win/src/jumplists/destlist.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11118
+upstream/crates/rf-win/src/jumplists/fixture.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9799
+upstream/crates/rf-win/src/jumplists/lnk.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,23541
+upstream/crates/rf-win/src/jumplists/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,25092
+upstream/crates/rf-win/src/jumplists/tests.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,23820
+upstream/crates/rf-win/src/keys.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2617
+upstream/crates/rf-win/src/known.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8146
+upstream/crates/rf-win/src/lib.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5830
+upstream/crates/rf-win/src/libraries.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3784
+upstream/crates/rf-win/src/listing.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,31538
+upstream/crates/rf-win/src/localized.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12246
+upstream/crates/rf-win/src/lockers.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,32135
+upstream/crates/rf-win/src/look/decode.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,50754
+upstream/crates/rf-win/src/look/hook.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9258
+upstream/crates/rf-win/src/look/keys.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7627
+upstream/crates/rf-win/src/look/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,187
+upstream/crates/rf-win/src/look/pdf.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,17338
+upstream/crates/rf-win/src/look/target.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12009
+upstream/crates/rf-win/src/look/win.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11345
+upstream/crates/rf-win/src/memory.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2813
+upstream/crates/rf-win/src/menu_theme.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3216
+upstream/crates/rf-win/src/mft.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,34020
+upstream/crates/rf-win/src/nameindex.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,101047
+upstream/crates/rf-win/src/neighbours.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,21096
+upstream/crates/rf-win/src/netprobe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,20559
+upstream/crates/rf-win/src/network.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,18641
+upstream/crates/rf-win/src/ocr.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16841
+upstream/crates/rf-win/src/openrules.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11892
+upstream/crates/rf-win/src/openwith.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12829
+upstream/crates/rf-win/src/organize.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,62538
+upstream/crates/rf-win/src/osver.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3326
+upstream/crates/rf-win/src/overlays.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6334
+upstream/crates/rf-win/src/ownfolder.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15581
+upstream/crates/rf-win/src/package.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6221
+upstream/crates/rf-win/src/pane_picture.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,25627
+upstream/crates/rf-win/src/pe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6423
+upstream/crates/rf-win/src/picker_uia.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,25269
+upstream/crates/rf-win/src/pkgverbs.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,35414
+upstream/crates/rf-win/src/plm.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4653
+upstream/crates/rf-win/src/portable.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12124
+upstream/crates/rf-win/src/press_activate.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5708
+upstream/crates/rf-win/src/preview_host.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,86110
+upstream/crates/rf-win/src/propcols.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,54338
+upstream/crates/rf-win/src/props.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8080
+upstream/crates/rf-win/src/psd_thumb/matrix.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5179
+upstream/crates/rf-win/src/psd_thumb.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,21287
+upstream/crates/rf-win/src/recycle.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,70151
+upstream/crates/rf-win/src/recycle_settings.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8225
+upstream/crates/rf-win/src/remote.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5338
+upstream/crates/rf-win/src/removal.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,17529
+upstream/crates/rf-win/src/rotate.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11229
+upstream/crates/rf-win/src/runcmd.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16425
+upstream/crates/rf-win/src/runfind.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,561
+upstream/crates/rf-win/src/scrollbars.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1276
+upstream/crates/rf-win/src/search/matcher.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2538
+upstream/crates/rf-win/src/search.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13712
+upstream/crates/rf-win/src/security.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13356
+upstream/crates/rf-win/src/sendto.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12799
+upstream/crates/rf-win/src/settingscat.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,46724
+upstream/crates/rf-win/src/sftp.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,55210
+upstream/crates/rf-win/src/share.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4489
+upstream/crates/rf-win/src/shell.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,82358
+upstream/crates/rf-win/src/shell_switch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12490
+upstream/crates/rf-win/src/shell_window.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,24764
+upstream/crates/rf-win/src/shellfolder.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,34122
+upstream/crates/rf-win/src/shellhost/appcmd.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,27859
+upstream/crates/rf-win/src/shellhost/input_panel.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4434
+upstream/crates/rf-win/src/shellhost/minimized.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,21779
+upstream/crates/rf-win/src/shellhost/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1446
+upstream/crates/rf-win/src/shellhost/mode.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9462
+upstream/crates/rf-win/src/shellhost/probe.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12334
+upstream/crates/rf-win/src/shellhost/ready.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3067
+upstream/crates/rf-win/src/shellhost/shellhook.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,29339
+upstream/crates/rf-win/src/shellhost/watch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,10113
+upstream/crates/rf-win/src/shellhost/workarea.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12891
+upstream/crates/rf-win/src/shortcut.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14761
+upstream/crates/rf-win/src/signature.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16110
+upstream/crates/rf-win/src/single_instance.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,30059
+upstream/crates/rf-win/src/smart_app_control.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2359
+upstream/crates/rf-win/src/snip/capture.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12134
+upstream/crates/rf-win/src/snip/clip.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11160
+upstream/crates/rf-win/src/snip/encode.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12244
+upstream/crates/rf-win/src/snip/escape.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14308
+upstream/crates/rf-win/src/snip/frame.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7038
+upstream/crates/rf-win/src/snip/geom.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12929
+upstream/crates/rf-win/src/snip/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2024
+upstream/crates/rf-win/src/snip/model.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,11008
+upstream/crates/rf-win/src/snip/place.rs,rf-win,UI/GPUI: requires Android UI port,True,True,False,False,False,17979
+upstream/crates/rf-win/src/snip/save.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7633
+upstream/crates/rf-win/src/sound.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4613
+upstream/crates/rf-win/src/sta.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,29280
+upstream/crates/rf-win/src/startup/gate.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4522
+upstream/crates/rf-win/src/startup/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5236
+upstream/crates/rf-win/src/startup/system.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,44659
+upstream/crates/rf-win/src/statepipe.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9822
+upstream/crates/rf-win/src/stayup.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4876
+upstream/crates/rf-win/src/switcher/activate.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,17260
+upstream/crates/rf-win/src/switcher/chord.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,17814
+upstream/crates/rf-win/src/switcher/hook.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,38400
+upstream/crates/rf-win/src/switcher/layout.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13610
+upstream/crates/rf-win/src/switcher/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14679
+upstream/crates/rf-win/src/switcher/mru.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3992
+upstream/crates/rf-win/src/switcher/rules.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,31263
+upstream/crates/rf-win/src/switcher/select.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,7870
+upstream/crates/rf-win/src/switcher/session.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12401
+upstream/crates/rf-win/src/switcher/source.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12887
+upstream/crates/rf-win/src/switcher/thumbs.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,20042
+upstream/crates/rf-win/src/switcher/watch.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5416
+upstream/crates/rf-win/src/syncroots.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11826
+upstream/crates/rf-win/src/sysparams.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1813
+upstream/crates/rf-win/src/sysstatus/audio.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,31660
+upstream/crates/rf-win/src/sysstatus/bluetooth.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,28776
+upstream/crates/rf-win/src/sysstatus/brightness.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,20521
+upstream/crates/rf-win/src/sysstatus/btaudio.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,23048
+upstream/crates/rf-win/src/sysstatus/hyperwatch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13711
+upstream/crates/rf-win/src/sysstatus/inuse.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6658
+upstream/crates/rf-win/src/sysstatus/media.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,34544
+upstream/crates/rf-win/src/sysstatus/mod.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11332
+upstream/crates/rf-win/src/sysstatus/network.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,30952
+upstream/crates/rf-win/src/sysstatus/power.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12270
+upstream/crates/rf-win/src/sysstatus/radio.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7266
+upstream/crates/rf-win/src/sysstatus/toggles.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9070
+upstream/crates/rf-win/src/sysstatus/wifi.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,37575
+upstream/crates/rf-win/src/taskbar_autohide.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9560
+upstream/crates/rf-win/src/taskbar_hide.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,42535
+upstream/crates/rf-win/src/taskbar_progress.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1769
+upstream/crates/rf-win/src/tasklist.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,32471
+upstream/crates/rf-win/src/thumb_disk.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,39642
+upstream/crates/rf-win/src/thumb_limit.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11227
+upstream/crates/rf-win/src/thumbs.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,True,86835
+upstream/crates/rf-win/src/toast_post.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7415
+upstream/crates/rf-win/src/toasts/hint.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8161
+upstream/crates/rf-win/src/toasts/listener.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,20077
+upstream/crates/rf-win/src/toasts/mod.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,61509
+upstream/crates/rf-win/src/toasts/mute.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3367
+upstream/crates/rf-win/src/toasts/restext.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5659
+upstream/crates/rf-win/src/tr.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1115
+upstream/crates/rf-win/src/tray.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16603
+upstream/crates/rf-win/src/tray_wire/appbar.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,19417
+upstream/crates/rf-win/src/tray_wire/bytes.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5274
+upstream/crates/rf-win/src/tray_wire/click.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,28348
+upstream/crates/rf-win/src/tray_wire/dump.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9877
+upstream/crates/rf-win/src/tray_wire/forward.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,21770
+upstream/crates/rf-win/src/tray_wire/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,16273
+upstream/crates/rf-win/src/tray_wire/notify.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,43912
+upstream/crates/rf-win/src/tray_wire/rect.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,13934
+upstream/crates/rf-win/src/tray_wire/service.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3779
+upstream/crates/rf-win/src/trayhost/adopt.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15000
+upstream/crates/rf-win/src/trayhost/appbar_server.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5708
+upstream/crates/rf-win/src/trayhost/clicks.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,16867
+upstream/crates/rf-win/src/trayhost/core.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,54478
+upstream/crates/rf-win/src/trayhost/fakes.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9100
+upstream/crates/rf-win/src/trayhost/handshake.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6367
+upstream/crates/rf-win/src/trayhost/host.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4669
+upstream/crates/rf-win/src/trayhost/lifecycle.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,16800
+upstream/crates/rf-win/src/trayhost/mod.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13901
+upstream/crates/rf-win/src/trayhost/model.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,41926
+upstream/crates/rf-win/src/trayhost/order.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5282
+upstream/crates/rf-win/src/trayhost/own_icons.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14133
+upstream/crates/rf-win/src/trayhost/pixels.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10577
+upstream/crates/rf-win/src/trayhost/relay.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,14745
+upstream/crates/rf-win/src/trayhost/shared.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10536
+upstream/crates/rf-win/src/trayhost/stall.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3641
+upstream/crates/rf-win/src/trayhost/testkit.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6966
+upstream/crates/rf-win/src/trayhost/traits.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4733
+upstream/crates/rf-win/src/trayhost/view.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5019
+upstream/crates/rf-win/src/trayhost/win.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,57440
+upstream/crates/rf-win/src/tree_watch.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4574
+upstream/crates/rf-win/src/ui_watch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5237
+upstream/crates/rf-win/src/usn.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6918
+upstream/crates/rf-win/src/vfiles.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,83834
+upstream/crates/rf-win/src/volume.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11356
+upstream/crates/rf-win/src/watch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9295
+upstream/crates/rf-win/src/weather.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,23238
+upstream/crates/rf-win/src/weather_location.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,30179
+upstream/crates/rf-win/src/wide.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2935
+upstream/crates/rf-win/src/window.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,42186
+upstream/crates/rf-win/src/winkey/fakes.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2951
+upstream/crates/rf-win/src/winkey/layer.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,115208
+upstream/crates/rf-win/src/winkey/machine.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,34152
+upstream/crates/rf-win/src/winkey/mask.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3367
+upstream/crates/rf-win/src/winkey/mod.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,8681
+upstream/crates/rf-win/src/winkey/queue.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,19504
+upstream/crates/rf-win/src/winkey/remote.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5813
+upstream/crates/rf-win/src/winkey/service.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,53631
+upstream/crates/rf-win/src/winkey/shared.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,27610
+upstream/crates/rf-win/src/workfit.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4266
+upstream/crates/rf-win/src/wsearch.rs,rf-win,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13981
+upstream/crates/rf-win/src/wt_profiles.rs,rf-win,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,30269
+upstream/crates/rustdecoder/examples/audio_dump.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1167
+upstream/crates/rustdecoder/examples/audio_mfts.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,333
+upstream/crates/rustdecoder/examples/decode_speed.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1520
+upstream/crates/rustdecoder/examples/first_frame.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3272
+upstream/crates/rustdecoder/examples/index_time.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1289
+upstream/crates/rustdecoder/examples/mpeg2_profiles.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,960
+upstream/crates/rustdecoder/examples/mxf_dump.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2006
+upstream/crates/rustdecoder/examples/play_av_headless.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6584
+upstream/crates/rustdecoder/examples/play_headless.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4282
+upstream/crates/rustdecoder/examples/play_window.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7080
+upstream/crates/rustdecoder/examples/soak_window.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3692
+upstream/crates/rustdecoder/src/annexb.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5250
+upstream/crates/rustdecoder/src/audio.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,40999
+upstream/crates/rustdecoder/src/audio_out.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,36536
+upstream/crates/rustdecoder/src/av1.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,54673
+upstream/crates/rustdecoder/src/av1dec.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14434
+upstream/crates/rustdecoder/src/avi.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,22849
+upstream/crates/rustdecoder/src/bits.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5458
+upstream/crates/rustdecoder/src/container.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1354
+upstream/crates/rustdecoder/src/d3d11.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,24562
+upstream/crates/rustdecoder/src/decoder.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,14924
+upstream/crates/rustdecoder/src/dnx.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,18874
+upstream/crates/rustdecoder/src/dnxdec.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8499
+upstream/crates/rustdecoder/src/dnxtables.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,52476
+upstream/crates/rustdecoder/src/dpb.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15048
+upstream/crates/rustdecoder/src/dxva.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10666
+upstream/crates/rustdecoder/src/dxva_av1.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12981
+upstream/crates/rustdecoder/src/dxva_h264.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6685
+upstream/crates/rustdecoder/src/dxva_mpeg2.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6490
+upstream/crates/rustdecoder/src/dxva_vp9.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5671
+upstream/crates/rustdecoder/src/flac.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10645
+upstream/crates/rustdecoder/src/h264.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,21801
+upstream/crates/rustdecoder/src/h264_dpb.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,30662
+upstream/crates/rustdecoder/src/h264dec.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,12263
+upstream/crates/rustdecoder/src/hevc.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,39281
+upstream/crates/rustdecoder/src/lib.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,1926
+upstream/crates/rustdecoder/src/mkv.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,25817
+upstream/crates/rustdecoder/src/mp4.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,47683
+upstream/crates/rustdecoder/src/mpeg2.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,24543
+upstream/crates/rustdecoder/src/mpeg2dec.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,15504
+upstream/crates/rustdecoder/src/mxf.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,54055
+upstream/crates/rustdecoder/src/nal.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6488
+upstream/crates/rustdecoder/src/playback.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15636
+upstream/crates/rustdecoder/src/player.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,24891
+upstream/crates/rustdecoder/src/present.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,35557
+upstream/crates/rustdecoder/src/prores.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,20576
+upstream/crates/rustdecoder/src/proresdec.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8268
+upstream/crates/rustdecoder/src/ps.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,10177
+upstream/crates/rustdecoder/src/resample.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,9635
+upstream/crates/rustdecoder/src/slice.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,5528
+upstream/crates/rustdecoder/src/ts.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,44219
+upstream/crates/rustdecoder/src/video.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3641
+upstream/crates/rustdecoder/src/vp9.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,16979
+upstream/crates/rustdecoder/src/vp9dec.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11080
+upstream/crates/rustdecoder/src/window.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,36429
+upstream/crates/rustdecoder/tests/audio.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6221
+upstream/crates/rustdecoder/tests/audio_codecs.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,9242
+upstream/crates/rustdecoder/tests/audio_tracks.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6389
+upstream/crates/rustdecoder/tests/avi.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,18150
+upstream/crates/rustdecoder/tests/common/av.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3596
+upstream/crates/rustdecoder/tests/common/contclips.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3030
+upstream/crates/rustdecoder/tests/common/ffcompare.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,2168
+upstream/crates/rustdecoder/tests/common/fragclips.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,1797
+upstream/crates/rustdecoder/tests/common/mkvclips.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2631
+upstream/crates/rustdecoder/tests/common/mod.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,4380
+upstream/crates/rustdecoder/tests/common/tracks.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,3083
+upstream/crates/rustdecoder/tests/container_robust.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,2875
+upstream/crates/rustdecoder/tests/deinterlace.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,3738
+upstream/crates/rustdecoder/tests/dnx.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,21801
+upstream/crates/rustdecoder/tests/gpu_av1.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11287
+upstream/crates/rustdecoder/tests/gpu_h264.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,13174
+upstream/crates/rustdecoder/tests/gpu_hevc.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8134
+upstream/crates/rustdecoder/tests/gpu_mpeg2.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16155
+upstream/crates/rustdecoder/tests/gpu_vp9.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,16203
+upstream/crates/rustdecoder/tests/hevc.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,4153
+upstream/crates/rustdecoder/tests/mkv.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,12802
+upstream/crates/rustdecoder/tests/mp4.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,6122
+upstream/crates/rustdecoder/tests/mp4_frag.rs,rustdecoder,Potentially portable Rust: verify dependencies and filesystem assumptions,False,False,False,False,False,15255
+upstream/crates/rustdecoder/tests/mp4_frag_decode.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,5147
+upstream/crates/rustdecoder/tests/mxf.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,35003
+upstream/crates/rustdecoder/tests/par.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,7984
+upstream/crates/rustdecoder/tests/playback_av.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,31419
+upstream/crates/rustdecoder/tests/playback_mpeg2.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,6144
+upstream/crates/rustdecoder/tests/player.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,15499
+upstream/crates/rustdecoder/tests/present.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11289
+upstream/crates/rustdecoder/tests/prores.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,19510
+upstream/crates/rustdecoder/tests/ts.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,11241
+upstream/crates/rustdecoder/tests/window.rs,rustdecoder,Windows/platform adapter: replace with Android equivalent,False,True,False,False,False,8314

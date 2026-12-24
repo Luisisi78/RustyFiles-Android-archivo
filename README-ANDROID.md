@@ -54,3 +54,11 @@ La tarea `preBuild` compila el bridge Rust y deposita los `.so` en `app/src/main
 ## Verificación
 
 No se pudo ejecutar Cargo/Gradle ni probar el APK en un dispositivo en este entorno. La primera verificación de compilación real debe hacerse en GitHub Actions. Si el workflow falla, el log de Cargo/Gradle indicará las incompatibilidades exactas que deben corregirse.
+
+
+## Auditoría archivo por archivo
+
+Consulta `porting/source-file-inventory.csv` o `.json` para los 1,144 archivos Rust bajo `upstream/crates/`. La clasificación automática marca dependencias GPUI, Win32 y otros adaptadores; cada archivo necesita validación semántica antes de declararse portado.
+
+- `porting/PORTING-PLAN.md`: inventario por crate y orden de migración.
+- `porting/WINDOWS-UI-MAP.md`: mapa de los componentes visuales originales que deben reproducirse.
